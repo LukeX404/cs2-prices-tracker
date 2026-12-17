@@ -49089,42 +49089,42 @@
     },
     "SG 553 | Barricade (Battle-Scarred)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 9.41490909090909,
-            "last_30d": 9.981812499999998,
-            "last_90d": 10.894012658227844
+            "last_24h": 4.315,
+            "last_7d": 4.0415,
+            "last_30d": 4.0011875,
+            "last_90d": 4.4842962962962964
         }
     },
     "SG 553 | Barricade (Factory New)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 5.8834,
-            "last_30d": 6.59948888888889,
-            "last_90d": 8.739240384615384
+            "last_7d": 5.961,
+            "last_30d": 6.228977777777779,
+            "last_90d": 8.220242718446604
         }
     },
     "SG 553 | Barricade (Field-Tested)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 4.52975,
-            "last_30d": 4.66435,
-            "last_90d": 5.657680272108842
+            "last_24h": 4.959666666666667,
+            "last_7d": 4.738818181818181,
+            "last_30d": 4.630959183673469,
+            "last_90d": 5.307937888198757
         }
     },
     "SG 553 | Barricade (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 4.591666666666666,
-            "last_30d": 5.5398571428571435,
-            "last_90d": 6.98853409090909
+            "last_24h": 5.291,
+            "last_7d": 4.801615384615385,
+            "last_30d": 4.898391304347826,
+            "last_90d": 6.114616279069765
         }
     },
     "SG 553 | Barricade (Well-Worn)": {
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 9.15,
-            "last_90d": 12.292971428571429
+            "last_30d": 4.089,
+            "last_90d": 5.2305882352941175
         }
     },
     "SG 553 | Basket Halftone (Battle-Scarred)": {
@@ -49217,10 +49217,10 @@
     },
     "SG 553 | Bleached (Factory New)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.46,
-            "last_30d": 0.41597596153846167,
-            "last_90d": 0.54036569579288
+            "last_24h": 0.31023728813559326,
+            "last_7d": 0.33690789473684213,
+            "last_30d": 0.4135550660792952,
+            "last_90d": 0.501961096374889
         }
     },
     "SG 553 | Bleached (Field-Tested)": {
@@ -49252,7 +49252,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": null
+            "last_90d": 207.305
         }
     },
     "SG 553 | Bulldozer (Factory New)": {
@@ -49267,15 +49267,15 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 266.34866666666665,
-            "last_90d": 289.15621428571427
+            "last_30d": null,
+            "last_90d": 219.39674999999997
         }
     },
     "SG 553 | Bulldozer (Minimal Wear)": {
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 231.3,
+            "last_30d": null,
             "last_90d": 231.9275
         }
     },
@@ -49283,48 +49283,48 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 222.957,
-            "last_90d": 267.48266666666666
+            "last_30d": null,
+            "last_90d": 223.92700000000002
         }
     },
     "SG 553 | Candy Apple (Battle-Scarred)": {
         "steam": {
-            "last_24h": 6.6,
-            "last_7d": 6.838,
-            "last_30d": 6.742361111111111,
-            "last_90d": 7.081622448979593
+            "last_24h": null,
+            "last_7d": 3.69,
+            "last_30d": 3.6993749999999994,
+            "last_90d": 4.467499999999999
         }
     },
     "SG 553 | Candy Apple (Factory New)": {
         "steam": {
-            "last_24h": 8.377,
-            "last_7d": 8.212666666666667,
-            "last_30d": 8.050989583333333,
-            "last_90d": 9.323162576687118
+            "last_24h": 8.526333333333334,
+            "last_7d": 8.3185,
+            "last_30d": 8.061756097560979,
+            "last_90d": 8.935745161290326
         }
     },
     "SG 553 | Candy Apple (Field-Tested)": {
         "steam": {
-            "last_24h": 6.75,
-            "last_7d": 7.028653061224489,
-            "last_30d": 7.054362318840579,
-            "last_90d": 7.303432343234322
+            "last_24h": 3.965,
+            "last_7d": 3.7737499999999993,
+            "last_30d": 4.050942307692308,
+            "last_90d": 4.667555555555555
         }
     },
     "SG 553 | Candy Apple (Minimal Wear)": {
         "steam": {
-            "last_24h": 5.678,
-            "last_7d": 5.400428571428571,
-            "last_30d": 5.671320512820513,
-            "last_90d": 6.306531135531135
+            "last_24h": 6.256333333333334,
+            "last_7d": 5.8618,
+            "last_30d": 5.659038961038961,
+            "last_90d": 6.0888687943262445
         }
     },
     "SG 553 | Candy Apple (Well-Worn)": {
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 7.2585625,
-            "last_90d": 7.3999565217391305
+            "last_30d": 4.117714285714285,
+            "last_90d": 4.745
         }
     },
     "SG 553 | Colony IV (Battle-Scarred)": {
@@ -49905,42 +49905,42 @@
     },
     "SG 553 | Night Camo (Battle-Scarred)": {
         "steam": {
-            "last_24h": 0.030400000000000003,
-            "last_7d": 0.03289230769230769,
-            "last_30d": 0.044383592017738366,
-            "last_90d": 0.26403532008829983
+            "last_24h": 0.030862068965517242,
+            "last_7d": 0.27428671328671345,
+            "last_30d": 0.1141751152073733,
+            "last_90d": 0.29434317862165954
         }
     },
     "SG 553 | Night Camo (Factory New)": {
         "steam": {
-            "last_24h": 0.052125,
-            "last_7d": 0.06137499999999994,
-            "last_30d": 0.06550482573726557,
-            "last_90d": 0.06899752349042163
+            "last_24h": 0.05357843137254903,
+            "last_7d": 0.05688264669163544,
+            "last_30d": 0.062353841870824184,
+            "last_90d": 0.06581405631836153
         }
     },
     "SG 553 | Night Camo (Field-Tested)": {
         "steam": {
-            "last_24h": 0.0336219512195122,
-            "last_7d": 0.057888721804511316,
-            "last_30d": 0.05962328526204727,
-            "last_90d": 0.1240884996542971
+            "last_24h": 0.032409090909090915,
+            "last_7d": 0.03266487213997307,
+            "last_30d": 0.060766252220248965,
+            "last_90d": 0.12559079307201323
         }
     },
     "SG 553 | Night Camo (Minimal Wear)": {
         "steam": {
-            "last_24h": 0.03307964601769911,
-            "last_7d": 0.067274,
-            "last_30d": 0.04676773162939307,
-            "last_90d": 0.28721023856858874
+            "last_24h": 0.032381818181818185,
+            "last_7d": 0.03111162790697675,
+            "last_30d": 0.038684535287312076,
+            "last_90d": 0.35800657557642984
         }
     },
     "SG 553 | Night Camo (Well-Worn)": {
         "steam": {
-            "last_24h": 0.03,
-            "last_7d": 0.03215384615384616,
-            "last_30d": 0.3508952380952385,
-            "last_90d": 0.15960463917525727
+            "last_24h": 0.03125,
+            "last_7d": 0.03142857142857143,
+            "last_30d": 0.032138075313807524,
+            "last_90d": 0.2720258975868152
         }
     },
     "SG 553 | Ol' Rusty (Battle-Scarred)": {
@@ -50138,9 +50138,9 @@
     "SG 553 | Tornado (Battle-Scarred)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.42,
-            "last_30d": 9.738636363636365,
-            "last_90d": 10.265878787878789
+            "last_7d": 9.646999999999998,
+            "last_30d": 10.146714285714285,
+            "last_90d": 10.053899999999999
         }
     },
     "SG 553 | Tornado (Factory New)": {
@@ -50148,31 +50148,31 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 93.72399999999999
+            "last_90d": 79.16
         }
     },
     "SG 553 | Tornado (Field-Tested)": {
         "steam": {
-            "last_24h": 9.73,
-            "last_7d": 9.661666666666667,
-            "last_30d": 10.23859375,
-            "last_90d": 10.725429906542054
+            "last_24h": 9.465,
+            "last_7d": 18.72471428571428,
+            "last_30d": 12.22348,
+            "last_90d": 11.024870370370369
         }
     },
     "SG 553 | Tornado (Minimal Wear)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 10.839500000000001,
-            "last_30d": 11.404333333333334,
-            "last_90d": 13.432771428571428
+            "last_7d": 10.690249999999999,
+            "last_30d": 11.439294117647059,
+            "last_90d": 12.92155
         }
     },
     "SG 553 | Tornado (Well-Worn)": {
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 10.029599999999999,
-            "last_90d": 10.67256
+            "last_30d": 10.407,
+            "last_90d": 10.327055555555555
         }
     },
     "SG 553 | Traveler (Battle-Scarred)": {
@@ -50377,42 +50377,42 @@
     },
     "SSG 08 | Abyss (Battle-Scarred)": {
         "steam": {
-            "last_24h": 0.38589285714285715,
-            "last_7d": 0.39248034934497844,
-            "last_30d": 0.4309474237644581,
-            "last_90d": 0.4627813477395516
+            "last_24h": 0.37470370370370376,
+            "last_7d": 0.37910882352941155,
+            "last_30d": 0.40968070519098887,
+            "last_90d": 0.4503688595231258
         }
     },
     "SSG 08 | Abyss (Factory New)": {
         "steam": {
-            "last_24h": 4.21525,
-            "last_7d": 4.795266666666667,
-            "last_30d": 4.837087500000002,
-            "last_90d": 5.730678385416664
+            "last_24h": 4.505375,
+            "last_7d": 4.776181818181817,
+            "last_30d": 4.763781512605039,
+            "last_90d": 5.301197564276047
         }
     },
     "SSG 08 | Abyss (Field-Tested)": {
         "steam": {
-            "last_24h": 0.5270892857142858,
-            "last_7d": 0.5625487106017194,
-            "last_30d": 0.5860170760934689,
-            "last_90d": 0.641870042492918
+            "last_24h": 0.5527619047619046,
+            "last_7d": 0.5579723926380366,
+            "last_30d": 0.5632791178497589,
+            "last_90d": 0.619677094868956
         }
     },
     "SSG 08 | Abyss (Minimal Wear)": {
         "steam": {
-            "last_24h": 1.0151630434782608,
-            "last_7d": 0.9982657992565058,
-            "last_30d": 1.1139916483516483,
-            "last_90d": 1.265884881745721
+            "last_24h": 1.0796417910447762,
+            "last_7d": 1.0741176470588234,
+            "last_30d": 1.0643167181296875,
+            "last_90d": 1.215163919045704
         }
     },
     "SSG 08 | Abyss (Well-Worn)": {
         "steam": {
-            "last_24h": 0.3861578947368421,
-            "last_7d": 0.38971739130434807,
-            "last_30d": 0.4155865570599607,
-            "last_90d": 0.5752098514662946
+            "last_24h": 0.3747027027027027,
+            "last_7d": 0.3694817749603803,
+            "last_30d": 0.3908762557077626,
+            "last_90d": 0.4286686785668424
         }
     },
     "SSG 08 | Acid Fade (Factory New)": {
@@ -50506,25 +50506,25 @@
     "SSG 08 | Blood in the Water (Factory New)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 250.77,
-            "last_30d": 274.4489,
-            "last_90d": 297.4335862068965
+            "last_7d": 125.89299999999999,
+            "last_30d": 125.69807142857141,
+            "last_90d": 145.04122807017544
         }
     },
     "SSG 08 | Blood in the Water (Field-Tested)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 135.88233333333332,
-            "last_30d": 128.57025000000002,
-            "last_90d": 128.12907499999997
+            "last_7d": 103.327,
+            "last_30d": 102.76116666666667,
+            "last_90d": 103.54550000000002
         }
     },
     "SSG 08 | Blood in the Water (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 138.66645833333334,
-            "last_30d": 132.2357521367522,
-            "last_90d": 131.21841033434646
+            "last_24h": 103.926,
+            "last_7d": 97.24217647058825,
+            "last_30d": 95.02164556962025,
+            "last_90d": 101.93467999999996
         }
     },
     "SSG 08 | Bloodshot (Battle-Scarred)": {
@@ -50689,26 +50689,26 @@
     },
     "SSG 08 | Carbon Fiber (Minimal Wear)": {
         "steam": {
-            "last_24h": 2.2929999999999997,
-            "last_7d": 2.4165,
-            "last_30d": 2.602918918918919,
-            "last_90d": 3.281846715328467
+            "last_24h": 2.4499999999999997,
+            "last_7d": 2.32,
+            "last_30d": 2.3420645161290325,
+            "last_90d": 3.078808823529412
         }
     },
     "SSG 08 | Dark Water (Field-Tested)": {
         "steam": {
-            "last_24h": 2.1874000000000002,
-            "last_7d": 2.509815789473684,
-            "last_30d": 3.019974358974356,
-            "last_90d": 2.9161975736568473
+            "last_24h": 2.2245000000000004,
+            "last_7d": 2.5006521739130436,
+            "last_30d": 2.913874285714285,
+            "last_90d": 2.790142105263159
         }
     },
     "SSG 08 | Dark Water (Minimal Wear)": {
         "steam": {
-            "last_24h": 8.97,
-            "last_7d": 8.806611111111113,
-            "last_30d": 8.789909090909092,
-            "last_90d": 14.443934718100895
+            "last_24h": 21.857428571428574,
+            "last_7d": 15.293542635658914,
+            "last_30d": 12.87027669902912,
+            "last_90d": 13.163922535211269
         }
     },
     "SSG 08 | Death Strike (Battle-Scarred)": {
@@ -50753,42 +50753,42 @@
     },
     "SSG 08 | Death's Head (Battle-Scarred)": {
         "steam": {
-            "last_24h": 21.55,
-            "last_7d": 22.943,
-            "last_30d": 22.837037037037035,
-            "last_90d": 24.403394736842102
+            "last_24h": null,
+            "last_7d": 12.913285714285715,
+            "last_30d": 13.176647058823532,
+            "last_90d": 19.290043956043952
         }
     },
     "SSG 08 | Death's Head (Factory New)": {
         "steam": {
-            "last_24h": 51.749,
-            "last_7d": 57.08175,
-            "last_30d": 64.72183018867923,
-            "last_90d": 58.97829556650247
+            "last_24h": null,
+            "last_7d": 32.6935,
+            "last_30d": 22.726,
+            "last_90d": 25.99771111111111
         }
     },
     "SSG 08 | Death's Head (Field-Tested)": {
         "steam": {
-            "last_24h": 25.492666666666665,
-            "last_7d": 23.2235,
-            "last_30d": 25.186617647058824,
-            "last_90d": 27.916810185185188
+            "last_24h": 14.435,
+            "last_7d": 14.264,
+            "last_30d": 14.670700000000004,
+            "last_90d": 19.124819444444437
         }
     },
     "SSG 08 | Death's Head (Minimal Wear)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 32.53625,
-            "last_30d": 34.71753191489363,
-            "last_90d": 40.47500649350648
+            "last_7d": 16.49425,
+            "last_30d": 15.921,
+            "last_90d": 19.770826530612243
         }
     },
     "SSG 08 | Death's Head (Well-Worn)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 20.985333333333333,
-            "last_30d": 21.739038461538463,
-            "last_90d": 24.821510869565213
+            "last_24h": 12.62,
+            "last_7d": 12.739714285714285,
+            "last_30d": 13.5595,
+            "last_90d": 18.272902777777777
         }
     },
     "SSG 08 | Detour (Factory New)": {
@@ -50866,41 +50866,41 @@
     "SSG 08 | Dragonfire (Battle-Scarred)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 242.97,
-            "last_30d": 355.14266666666657,
-            "last_90d": 331.46789999999993
+            "last_7d": 191.97833333333335,
+            "last_30d": 189.4597692307692,
+            "last_90d": 206.72191666666671
         }
     },
     "SSG 08 | Dragonfire (Factory New)": {
         "steam": {
-            "last_24h": 524.0525,
-            "last_7d": 540.9585714285715,
-            "last_30d": 570.1500869565216,
-            "last_90d": 589.4734169381109
+            "last_24h": 337.98199999999997,
+            "last_7d": 327.03507692307693,
+            "last_30d": 319.8095438596491,
+            "last_90d": 357.38359374999993
         }
     },
     "SSG 08 | Dragonfire (Field-Tested)": {
         "steam": {
-            "last_24h": 375.30400000000003,
-            "last_7d": 379.67196666666666,
-            "last_30d": 405.30367484662554,
-            "last_90d": 375.0446789137382
+            "last_24h": 235.0035,
+            "last_7d": 224.3314444444444,
+            "last_30d": 205.72070666666664,
+            "last_90d": 232.53283132530115
         }
     },
     "SSG 08 | Dragonfire (Minimal Wear)": {
         "steam": {
-            "last_24h": 416.59799999999996,
-            "last_7d": 426.55241176470594,
-            "last_30d": 443.2165249999997,
-            "last_90d": 422.30684380305615
+            "last_24h": 278.103,
+            "last_7d": 239.81033333333338,
+            "last_30d": 237.78629126213593,
+            "last_90d": 270.288265917603
         }
     },
     "SSG 08 | Dragonfire (Well-Worn)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 372.07399999999996,
-            "last_30d": 365.1808695652174,
-            "last_90d": 339.50989610389615
+            "last_7d": 204.04,
+            "last_30d": 199.4540769230769,
+            "last_90d": 201.87833333333333
         }
     },
     "SSG 08 | Fever Dream (Battle-Scarred)": {
@@ -51425,42 +51425,42 @@
     },
     "SSG 08 | Parallax (Battle-Scarred)": {
         "steam": {
-            "last_24h": 3.9373076923076926,
-            "last_7d": 3.95217741935484,
-            "last_30d": 4.115694533762057,
-            "last_90d": 4.4110500595947535
+            "last_24h": 2.0251999999999994,
+            "last_7d": 2.0131764705882356,
+            "last_30d": 2.2095517241379303,
+            "last_90d": 2.410811715481173
         }
     },
     "SSG 08 | Parallax (Factory New)": {
         "steam": {
-            "last_24h": 28.279,
-            "last_7d": 27.585380952380948,
-            "last_30d": 28.432635294117645,
-            "last_90d": 34.131798045602594
+            "last_24h": 14.236,
+            "last_7d": 14.840736842105263,
+            "last_30d": 13.848639344262295,
+            "last_90d": 17.570220689655166
         }
     },
     "SSG 08 | Parallax (Field-Tested)": {
         "steam": {
-            "last_24h": 4.914388888888889,
-            "last_7d": 4.806559322033899,
-            "last_30d": 5.13615972222222,
-            "last_90d": 5.436777689243028
+            "last_24h": 3.094230769230769,
+            "last_7d": 3.02427536231884,
+            "last_30d": 3.3542740740740724,
+            "last_90d": 3.8547500000000006
         }
     },
     "SSG 08 | Parallax (Minimal Wear)": {
         "steam": {
-            "last_24h": 12.755333333333333,
-            "last_7d": 13.825790697674416,
-            "last_30d": 15.710798029556653,
-            "last_90d": 19.060771002710037
+            "last_24h": 8.7265,
+            "last_7d": 8.836275862068968,
+            "last_30d": 8.330041322314047,
+            "last_90d": 11.014937837837833
         }
     },
     "SSG 08 | Parallax (Well-Worn)": {
         "steam": {
-            "last_24h": 3.924428571428571,
-            "last_7d": 3.867285714285715,
-            "last_30d": 4.83292565055762,
-            "last_90d": 4.67702493074792
+            "last_24h": 2.1435000000000004,
+            "last_7d": 2.1774999999999998,
+            "last_30d": 2.293973333333333,
+            "last_90d": 2.5710717131474095
         }
     },
     "SSG 08 | Prey (Battle-Scarred)": {
@@ -51769,42 +51769,42 @@
     },
     "SSG 08 | Threat Detected (Battle-Scarred)": {
         "steam": {
-            "last_24h": 10.89,
-            "last_7d": 11.496749999999999,
-            "last_30d": 12.730250000000002,
-            "last_90d": 15.353333333333332
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": 11.30511111111111,
+            "last_90d": 14.37712
         }
     },
     "SSG 08 | Threat Detected (Factory New)": {
         "steam": {
-            "last_24h": 20.871,
-            "last_7d": 32.333,
-            "last_30d": 22.413437499999997,
-            "last_90d": 32.194519480519496
+            "last_24h": 20.217,
+            "last_7d": 20.57916666666667,
+            "last_30d": 21.56686956521739,
+            "last_90d": 27.380499999999994
         }
     },
     "SSG 08 | Threat Detected (Field-Tested)": {
         "steam": {
-            "last_24h": 11.927,
-            "last_7d": 12.235249999999999,
-            "last_30d": 13.34815789473684,
-            "last_90d": 15.191193548387096
+            "last_24h": null,
+            "last_7d": 12.7024,
+            "last_30d": 12.702940000000002,
+            "last_90d": 14.597118110236218
         }
     },
     "SSG 08 | Threat Detected (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 14.686875,
-            "last_30d": 15.06608571428571,
-            "last_90d": 16.985428571428564
+            "last_24h": 14.0775,
+            "last_7d": 13.679166666666667,
+            "last_30d": 14.097857142857142,
+            "last_90d": 16.25532824427481
         }
     },
     "SSG 08 | Threat Detected (Well-Worn)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.312,
+            "last_7d": null,
             "last_30d": 9.030999999999999,
-            "last_90d": 13.67657142857143
+            "last_90d": 12.872833333333332
         }
     },
     "SSG 08 | Tiger Tear (Battle-Scarred)": {
@@ -88927,6 +88927,38 @@
             "last_90d": 0.1832045088566833
         }
     },
+    "Souvenir SG 553 | Candy Apple (Factory New)": {
+        "steam": {
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": null
+        }
+    },
+    "Souvenir SG 553 | Candy Apple (Field-Tested)": {
+        "steam": {
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": 6.515,
+            "last_90d": 15.0725
+        }
+    },
+    "Souvenir SG 553 | Candy Apple (Minimal Wear)": {
+        "steam": {
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": null
+        }
+    },
+    "Souvenir SG 553 | Candy Apple (Well-Worn)": {
+        "steam": {
+            "last_24h": 0.132,
+            "last_7d": 0.132,
+            "last_30d": 0.132,
+            "last_90d": 0.132
+        }
+    },
     "Souvenir SG 553 | Damascus Steel (Battle-Scarred)": {
         "steam": {
             "last_24h": null,
@@ -89210,9 +89242,9 @@
     "Souvenir SG 553 | Night Camo (Factory New)": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": null,
-            "last_90d": 9.5845
+            "last_7d": 5.3,
+            "last_30d": 5.3,
+            "last_90d": 7.645
         }
     },
     "Souvenir SG 553 | Night Camo (Field-Tested)": {
@@ -89220,7 +89252,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 10.865
+            "last_90d": 9.856
         }
     },
     "Souvenir SG 553 | Night Camo (Minimal Wear)": {
@@ -89228,7 +89260,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 11.113
+            "last_90d": null
         }
     },
     "Souvenir SG 553 | Safari Print (Battle-Scarred)": {
@@ -89309,6 +89341,14 @@
             "last_7d": null,
             "last_30d": null,
             "last_90d": 5.868666666666667
+        }
+    },
+    "Souvenir SSG 08 | Abyss (Battle-Scarred)": {
+        "steam": {
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": 39.945
         }
     },
     "Souvenir SSG 08 | Abyss (Factory New)": {
@@ -89417,18 +89457,18 @@
     },
     "Souvenir SSG 08 | Carbon Fiber (Factory New)": {
         "steam": {
-            "last_24h": 1.7147727272727273,
-            "last_7d": 1.8222291666666663,
-            "last_30d": 2.0357698675496683,
-            "last_90d": 2.324020762916467
+            "last_24h": 2.3689130434782606,
+            "last_7d": 2.1053777777777776,
+            "last_30d": 2.026749596122778,
+            "last_90d": 2.2590636849781207
         }
     },
     "Souvenir SSG 08 | Carbon Fiber (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 1.9197894736842105,
-            "last_30d": 1.9718623853211001,
-            "last_90d": 2.2341618798955594
+            "last_24h": 2.0886,
+            "last_7d": 2.041666666666667,
+            "last_30d": 1.9212300884955744,
+            "last_90d": 2.16420424403183
         }
     },
     "Souvenir SSG 08 | Death Strike (Battle-Scarred)": {
@@ -114667,8 +114707,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 14.96675,
-            "last_90d": 16.510391304347827
+            "last_30d": 13.991800000000001,
+            "last_90d": 16.20157142857143
         }
     },
     "StatTrak™ SG 553 | Ultraviolet (Factory New)": {
@@ -114681,26 +114721,26 @@
     },
     "StatTrak™ SG 553 | Ultraviolet (Field-Tested)": {
         "steam": {
-            "last_24h": 16.375,
-            "last_7d": 17.4316,
-            "last_30d": 18.42212195121951,
-            "last_90d": 20.12147058823529
+            "last_24h": null,
+            "last_7d": 17.28475,
+            "last_30d": 17.806310344827583,
+            "last_90d": 19.657992481203014
         }
     },
     "StatTrak™ SG 553 | Ultraviolet (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 23.905,
-            "last_30d": 22.644400000000005,
-            "last_90d": 24.057208955223878
+            "last_24h": 13.966,
+            "last_7d": 20.254399999999997,
+            "last_30d": 20.481666666666666,
+            "last_90d": 22.91244776119403
         }
     },
     "StatTrak™ SG 553 | Ultraviolet (Well-Worn)": {
         "steam": {
-            "last_24h": 11.373,
-            "last_7d": 13.363666666666667,
-            "last_30d": 15.825000000000001,
-            "last_90d": 18.25294117647059
+            "last_24h": null,
+            "last_7d": 12.07,
+            "last_30d": 14.872857142857145,
+            "last_90d": 17.662433333333336
         }
     },
     "StatTrak™ SG 553 | Wave Spray (Battle-Scarred)": {
@@ -114745,42 +114785,42 @@
     },
     "StatTrak™ SSG 08 | Abyss (Battle-Scarred)": {
         "steam": {
-            "last_24h": 0.6205454545454544,
-            "last_7d": 0.770433962264151,
-            "last_30d": 0.783159420289855,
-            "last_90d": 0.827946196660482
+            "last_24h": 0.6567777777777777,
+            "last_7d": 0.6978000000000001,
+            "last_30d": 0.7610153256704981,
+            "last_90d": 0.8226176470588229
         }
     },
     "StatTrak™ SSG 08 | Abyss (Factory New)": {
         "steam": {
-            "last_24h": 7.53,
-            "last_7d": 12.099812500000002,
-            "last_30d": 13.642788732394363,
-            "last_90d": 15.388280952380951
+            "last_24h": null,
+            "last_7d": 14.5271,
+            "last_30d": 13.048875,
+            "last_90d": 14.969480198019802
         }
     },
     "StatTrak™ SSG 08 | Abyss (Field-Tested)": {
         "steam": {
-            "last_24h": 1.02355,
-            "last_7d": 1.055105882352941,
-            "last_30d": 1.1876333754740835,
-            "last_90d": 1.303261728395061
+            "last_24h": 1.1511724137931034,
+            "last_7d": 1.1245081081081074,
+            "last_30d": 1.0964238993710684,
+            "last_90d": 1.2699518775063794
         }
     },
     "StatTrak™ SSG 08 | Abyss (Minimal Wear)": {
         "steam": {
-            "last_24h": 2.776692307692308,
-            "last_7d": 2.805846846846847,
-            "last_30d": 2.9866673511293644,
-            "last_90d": 3.3784582132564878
+            "last_24h": 2.9875000000000003,
+            "last_7d": 2.9993965517241383,
+            "last_30d": 2.9403912133891197,
+            "last_90d": 3.1918220491312166
         }
     },
     "StatTrak™ SSG 08 | Abyss (Well-Worn)": {
         "steam": {
-            "last_24h": 0.72088,
-            "last_7d": 0.6857814569536423,
-            "last_30d": 0.7470083056478396,
-            "last_90d": 0.7892663162505468
+            "last_24h": 0.6727857142857143,
+            "last_7d": 0.6610173410404626,
+            "last_30d": 0.6982365930599369,
+            "last_90d": 0.7696350364963508
         }
     },
     "StatTrak™ SSG 08 | Big Iron (Battle-Scarred)": {
@@ -114834,17 +114874,17 @@
     "StatTrak™ SSG 08 | Blood in the Water (Field-Tested)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 250.4,
-            "last_30d": 278.6665,
-            "last_90d": 263.01014285714285
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": 249.295
         }
     },
     "StatTrak™ SSG 08 | Blood in the Water (Minimal Wear)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 363.906,
-            "last_30d": 346.4487142857143,
-            "last_90d": 326.1950476190476
+            "last_7d": null,
+            "last_30d": 229.913,
+            "last_90d": 271.965125
         }
     },
     "StatTrak™ SSG 08 | Bloodshot (Battle-Scarred)": {
@@ -114881,58 +114921,58 @@
     },
     "StatTrak™ SSG 08 | Dark Water (Field-Tested)": {
         "steam": {
-            "last_24h": 4.804285714285713,
-            "last_7d": 4.708392857142856,
-            "last_30d": 4.564320754716982,
-            "last_90d": 4.7020156006240255
+            "last_24h": 3.10325,
+            "last_7d": 6.946103448275862,
+            "last_30d": 4.297192592592593,
+            "last_90d": 3.8965070993914837
         }
     },
     "StatTrak™ SSG 08 | Dark Water (Minimal Wear)": {
         "steam": {
-            "last_24h": 7.01,
-            "last_7d": 6.566039999999999,
-            "last_30d": 6.4118962264150925,
-            "last_90d": 6.912182033096929
+            "last_24h": 7.029333333333333,
+            "last_7d": 8.097722222222222,
+            "last_30d": 7.243499999999998,
+            "last_90d": 6.931417302798986
         }
     },
     "StatTrak™ SSG 08 | Death's Head (Battle-Scarred)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 22.1,
-            "last_30d": 23.403166666666667,
-            "last_90d": 21.92873529411765
+            "last_24h": 13.83,
+            "last_7d": 16.429399999999998,
+            "last_30d": 15.756083333333331,
+            "last_90d": 15.17856
         }
     },
     "StatTrak™ SSG 08 | Death's Head (Factory New)": {
         "steam": {
-            "last_24h": 48.358,
-            "last_7d": 44.85633333333334,
-            "last_30d": 42.23958823529412,
-            "last_90d": 40.94134328358208
+            "last_24h": null,
+            "last_7d": 27.938333333333333,
+            "last_30d": 29.649375,
+            "last_90d": 33.1390606060606
         }
     },
     "StatTrak™ SSG 08 | Death's Head (Field-Tested)": {
         "steam": {
-            "last_24h": 23.9225,
-            "last_7d": 23.569052631578952,
-            "last_30d": 24.064339622641505,
-            "last_90d": 23.267654320987656
+            "last_24h": 17.1705,
+            "last_7d": 16.953363636363637,
+            "last_30d": 16.653219512195122,
+            "last_90d": 17.517577235772357
         }
     },
     "StatTrak™ SSG 08 | Death's Head (Minimal Wear)": {
         "steam": {
-            "last_24h": 26.624666666666666,
-            "last_7d": 26.624666666666666,
-            "last_30d": 28.558999999999997,
-            "last_90d": 29.708467741935483
+            "last_24h": null,
+            "last_7d": 17.365,
+            "last_30d": 19.743818181818185,
+            "last_90d": 22.190594594594597
         }
     },
     "StatTrak™ SSG 08 | Death's Head (Well-Worn)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 22.479666666666663,
-            "last_30d": 22.935095238095236,
-            "last_90d": 22.135705882352937
+            "last_24h": 17.432,
+            "last_7d": 16.295,
+            "last_30d": 15.924187499999999,
+            "last_90d": 16.219054545454547
         }
     },
     "StatTrak™ SSG 08 | Dezastre (Battle-Scarred)": {
@@ -114977,42 +115017,42 @@
     },
     "StatTrak™ SSG 08 | Dragonfire (Battle-Scarred)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 126.04249999999999,
-            "last_30d": 124.57741666666668,
-            "last_90d": 116.97521739130437
+            "last_24h": 77.146,
+            "last_7d": 77.146,
+            "last_30d": 102.47028571428571,
+            "last_90d": 103.53010256410255
         }
     },
     "StatTrak™ SSG 08 | Dragonfire (Factory New)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 350.1983333333333,
-            "last_30d": 288.05266666666665,
-            "last_90d": 259.47448809523803
+            "last_24h": 207.206,
+            "last_7d": 164.45374999999999,
+            "last_30d": 165.09032142857146,
+            "last_90d": 193.69970000000004
         }
     },
     "StatTrak™ SSG 08 | Dragonfire (Field-Tested)": {
         "steam": {
-            "last_24h": 145.71,
-            "last_7d": 152.3579090909091,
-            "last_30d": 152.12481818181817,
-            "last_90d": 133.60512707182315
+            "last_24h": null,
+            "last_7d": 103.87228571428572,
+            "last_30d": 108.25967647058822,
+            "last_90d": 111.43702205882356
         }
     },
     "StatTrak™ SSG 08 | Dragonfire (Minimal Wear)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 218.74085714285715,
-            "last_30d": 194.73682499999998,
-            "last_90d": 175.92719047619042
+            "last_24h": 98.85,
+            "last_7d": 101.80646153846155,
+            "last_30d": 119.43353124999999,
+            "last_90d": 140.10697391304348
         }
     },
     "StatTrak™ SSG 08 | Dragonfire (Well-Worn)": {
         "steam": {
             "last_24h": null,
-            "last_7d": 131.075,
-            "last_30d": 128.44133333333332,
-            "last_90d": 116.06878048780491
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": 120.9935
         }
     },
     "StatTrak™ SSG 08 | Fever Dream (Battle-Scarred)": {
@@ -115217,42 +115257,42 @@
     },
     "StatTrak™ SSG 08 | Parallax (Battle-Scarred)": {
         "steam": {
-            "last_24h": 4.358833333333334,
-            "last_7d": 4.54953125,
-            "last_30d": 4.557023255813951,
-            "last_90d": 4.981687943262413
+            "last_24h": 3.091,
+            "last_7d": 2.7084375,
+            "last_30d": 3.0764756097560997,
+            "last_90d": 3.6436972477064207
         }
     },
     "StatTrak™ SSG 08 | Parallax (Factory New)": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 35.805,
-            "last_30d": 30.249999999999996,
-            "last_90d": 31.53440559440561
+            "last_24h": 17.331,
+            "last_7d": 17.34866666666667,
+            "last_30d": 20.340678571428576,
+            "last_90d": 21.119018867924527
         }
     },
     "StatTrak™ SSG 08 | Parallax (Field-Tested)": {
         "steam": {
-            "last_24h": 5.645,
-            "last_7d": 5.7658249999999995,
-            "last_30d": 6.025357142857142,
-            "last_90d": 6.626308219178077
+            "last_24h": 4.2926,
+            "last_7d": 4.2696250000000004,
+            "last_30d": 4.4860299999999995,
+            "last_90d": 4.904836411609498
         }
     },
     "StatTrak™ SSG 08 | Parallax (Minimal Wear)": {
         "steam": {
-            "last_24h": 14.639999999999997,
-            "last_7d": 14.063677419354843,
-            "last_30d": 14.164187500000004,
-            "last_90d": 14.85676765375854
+            "last_24h": 9.59,
+            "last_7d": 9.087772727272728,
+            "last_30d": 9.404293333333333,
+            "last_90d": 11.231464684014867
         }
     },
     "StatTrak™ SSG 08 | Parallax (Well-Worn)": {
         "steam": {
-            "last_24h": 5.076,
-            "last_7d": 4.752555555555556,
-            "last_30d": 4.7708666666666675,
-            "last_90d": 5.282193460490462
+            "last_24h": 3.36,
+            "last_7d": 3.0889285714285712,
+            "last_30d": 3.3580133333333335,
+            "last_90d": 3.905084210526316
         }
     },
     "StatTrak™ SSG 08 | Rapid Transit (Battle-Scarred)": {
