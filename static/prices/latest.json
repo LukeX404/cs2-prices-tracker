@@ -122507,8 +122507,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 4.885,
-            "last_90d": 5.0375
+            "last_30d": null,
+            "last_90d": 4.885
         }
     },
     "Sticker | ANGE1 (Gold) | Berlin 2019": {
@@ -122561,10 +122561,10 @@
     },
     "Sticker | ANGE1 | London 2018": {
         "steam": {
-            "last_24h": 0.469,
-            "last_7d": 0.484,
-            "last_30d": 0.47912499999999997,
-            "last_90d": 0.5421052631578949
+            "last_24h": null,
+            "last_7d": 0.512,
+            "last_30d": 0.49060000000000004,
+            "last_90d": 0.5353428571428572
         }
     },
     "Sticker | ANNIHILATION (Glitter) | Paris 2023": {
@@ -122770,8 +122770,8 @@
     "Sticker | AZR | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.511,
-            "last_30d": 0.42100000000000004,
+            "last_7d": null,
+            "last_30d": 0.511,
             "last_90d": 0.4315555555555555
         }
     },
@@ -122993,10 +122993,10 @@
     },
     "Sticker | AdreN (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 1.93,
-            "last_7d": 2.4655,
-            "last_30d": 2.1076842105263163,
-            "last_90d": 2.203714285714286
+            "last_24h": null,
+            "last_7d": 2.4948,
+            "last_30d": 2.1648235294117653,
+            "last_90d": 2.1980857142857144
         }
     },
     "Sticker | AdreN (Foil) | Krakow 2017": {
@@ -123089,10 +123089,10 @@
     },
     "Sticker | AdreN | Katowice 2019": {
         "steam": {
-            "last_24h": 0.256,
-            "last_7d": 0.24064285714285713,
-            "last_30d": 0.2531842105263158,
-            "last_90d": 0.306588785046729
+            "last_24h": null,
+            "last_7d": 0.24988888888888888,
+            "last_30d": 0.2549807692307692,
+            "last_90d": 0.2998067226890756
         }
     },
     "Sticker | AdreN | Krakow 2017": {
@@ -123147,7 +123147,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": 3.639,
-            "last_30d": 3.6281818181818184,
+            "last_30d": 3.901777777777778,
             "last_90d": 3.7943043478260865
         }
     },
@@ -123177,10 +123177,10 @@
     },
     "Sticker | Aerial | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.48979999999999996,
-            "last_30d": 0.4973684210526315,
-            "last_90d": 0.5953131313131311
+            "last_24h": 0.55,
+            "last_7d": 0.5131666666666667,
+            "last_30d": 0.5019047619047619,
+            "last_90d": 0.5943168316831681
         }
     },
     "Sticker | After Hours Stabbyfish": {
@@ -123282,9 +123282,9 @@
     "Sticker | Aleksib (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 12.608,
+            "last_7d": null,
             "last_30d": 11.821166666666665,
-            "last_90d": 11.121125000000003
+            "last_90d": 11.163290322580645
         }
     },
     "Sticker | Aleksib (Foil) | Singapore 2026": {
@@ -123578,9 +123578,9 @@
     "Sticker | Aleksib | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.4367272727272729,
-            "last_30d": 1.5409375000000003,
-            "last_90d": 1.8632521008403349
+            "last_7d": 1.3862857142857143,
+            "last_30d": 1.5176800000000004,
+            "last_90d": 1.8737350427350417
         }
     },
     "Sticker | Aleksib | Paris 2023": {
@@ -124602,9 +124602,9 @@
     "Sticker | Avangar (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 5.73,
-            "last_30d": 6.7114,
-            "last_90d": 7.90821875
+            "last_7d": null,
+            "last_30d": 5.792714285714285,
+            "last_90d": 6.548562499999997
         }
     },
     "Sticker | Avangar (Holo) | Berlin 2019": {
@@ -124626,9 +124626,9 @@
     "Sticker | Avangar (Holo) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.208625,
-            "last_30d": 2.4353749999999996,
-            "last_90d": 2.5464629629629627
+            "last_7d": 2.3336363636363635,
+            "last_30d": 1.9952205882352942,
+            "last_90d": 2.2996914893617024
         }
     },
     "Sticker | Avangar | Berlin 2019": {
@@ -124650,9 +124650,9 @@
     "Sticker | Avangar | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.043,
-            "last_30d": 2.215722222222222,
-            "last_90d": 2.1080188679245286
+            "last_7d": 1.28,
+            "last_30d": 1.531909090909091,
+            "last_90d": 1.912741935483871
         }
     },
     "Sticker | Awp Country": {
@@ -125290,9 +125290,9 @@
     "Sticker | BIG (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 9.927,
-            "last_30d": 10.3135,
-            "last_90d": 11.182076923076924
+            "last_7d": 10.214,
+            "last_30d": 10.094249999999999,
+            "last_90d": 10.881846153846153
         }
     },
     "Sticker | BIG (Foil) | Krakow 2017": {
@@ -125441,10 +125441,10 @@
     },
     "Sticker | BIG (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 4.624,
-            "last_7d": 4.386333333333333,
-            "last_30d": 4.106791666666666,
-            "last_90d": 3.99605031446541
+            "last_24h": null,
+            "last_7d": 4.249714285714286,
+            "last_30d": 4.55025,
+            "last_90d": 3.8531483870967747
         }
     },
     "Sticker | BIG (Holo) | Krakow 2017": {
@@ -125530,9 +125530,9 @@
     "Sticker | BIG | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.17,
-            "last_30d": 2.1794285714285717,
-            "last_90d": 2.297722222222223
+            "last_7d": 1.64025,
+            "last_30d": 1.844625,
+            "last_90d": 2.0487499999999996
         }
     },
     "Sticker | BIG | Krakow 2017": {
@@ -127441,10 +127441,10 @@
     },
     "Sticker | Brollan | Katowice 2019": {
         "steam": {
-            "last_24h": 0.2945,
-            "last_7d": 0.2774,
-            "last_30d": 0.32563636363636367,
-            "last_90d": 0.36616901408450697
+            "last_24h": null,
+            "last_7d": 0.2811666666666667,
+            "last_30d": 0.32595454545454544,
+            "last_90d": 0.3627999999999999
         }
     },
     "Sticker | Brollan | Paris 2023": {
@@ -127971,8 +127971,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": null,
-            "last_90d": 5.989
+            "last_30d": 4.43,
+            "last_90d": 4.43
         }
     },
     "Sticker | Calyx (Glitter) | Antwerp 2022": {
@@ -128065,10 +128065,10 @@
     },
     "Sticker | Calyx | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.86,
-            "last_30d": 0.8211666666666667,
-            "last_90d": 0.9994
+            "last_24h": 0.444,
+            "last_7d": 0.444,
+            "last_30d": 0.7106666666666667,
+            "last_90d": 0.9016956521739131
         }
     },
     "Sticker | Camper": {
@@ -128657,10 +128657,10 @@
     },
     "Sticker | Cloud9 (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 23.926,
-            "last_7d": 24.418999999999997,
-            "last_30d": 28.581333333333337,
-            "last_90d": 29.620545454545457
+            "last_24h": null,
+            "last_7d": 29.99,
+            "last_30d": 26.011749999999996,
+            "last_90d": 28.5845
         }
     },
     "Sticker | Cloud9 (Foil) | Krakow 2017": {
@@ -128793,10 +128793,10 @@
     },
     "Sticker | Cloud9 (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 9.346,
-            "last_7d": 10.053142857142857,
-            "last_30d": 11.161833333333334,
-            "last_90d": 13.110735849056605
+            "last_24h": 9.523,
+            "last_7d": 9.3385,
+            "last_30d": 9.474387096774192,
+            "last_90d": 11.379
         }
     },
     "Sticker | Cloud9 (Holo) | Krakow 2017": {
@@ -128929,10 +128929,10 @@
     },
     "Sticker | Cloud9 | Katowice 2019": {
         "steam": {
-            "last_24h": 2.101,
-            "last_7d": 2.0789090909090913,
-            "last_30d": 2.2624782608695653,
-            "last_90d": 2.6783831168831167
+            "last_24h": 2.0916249999999996,
+            "last_7d": 1.9735909090909092,
+            "last_30d": 1.9238043478260867,
+            "last_90d": 2.26380701754386
         }
     },
     "Sticker | Cloud9 | Krakow 2017": {
@@ -129930,9 +129930,9 @@
     "Sticker | DeadFox (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 5.378833333333333,
-            "last_90d": 5.989545454545455
+            "last_7d": 4.624,
+            "last_30d": 6.26575,
+            "last_90d": 6.064999999999999
         }
     },
     "Sticker | DeadFox (Gold) | Berlin 2019": {
@@ -129986,9 +129986,9 @@
     "Sticker | DeadFox | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.8425,
-            "last_30d": 0.7444166666666666,
-            "last_90d": 0.7260800000000001
+            "last_7d": 0.94,
+            "last_30d": 0.8506399999999998,
+            "last_90d": 0.7645932203389831
         }
     },
     "Sticker | Death Comes": {
@@ -130801,10 +130801,10 @@
     },
     "Sticker | ENCE (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": 10.294235294117648,
-            "last_90d": 10.380787878787878
+            "last_24h": 8.809,
+            "last_7d": 9.3375,
+            "last_30d": 11.352409090909088,
+            "last_90d": 34.31440125391848
         }
     },
     "Sticker | ENCE (Foil) | Stockholm 2021": {
@@ -130913,10 +130913,10 @@
     },
     "Sticker | ENCE (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.7904,
-            "last_7d": 2.6574,
-            "last_30d": 3.005240740740741,
-            "last_90d": 3.2242350230414734
+            "last_24h": 3.0008,
+            "last_7d": 3.133,
+            "last_30d": 3.6248088235294134,
+            "last_90d": 14.265810251798557
         }
     },
     "Sticker | ENCE (Holo) | Paris 2023": {
@@ -130969,10 +130969,10 @@
     },
     "Sticker | ENCE | Katowice 2019": {
         "steam": {
-            "last_24h": 0.9096363636363637,
-            "last_7d": 0.9967727272727273,
-            "last_30d": 0.9195927835051548,
-            "last_90d": 0.7383750000000004
+            "last_24h": 0.49049999999999994,
+            "last_7d": 0.5348749999999999,
+            "last_30d": 0.5333755102040818,
+            "last_90d": 2.7475803044423697
         }
     },
     "Sticker | ENCE | Paris 2023": {
@@ -131770,9 +131770,9 @@
     "Sticker | EliGE | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.664,
-            "last_30d": 1.64475,
-            "last_90d": 1.756333333333333
+            "last_7d": 1.72,
+            "last_30d": 1.7772499999999998,
+            "last_90d": 1.7526999999999997
         }
     },
     "Sticker | EliGE | MLG Columbus 2016": {
@@ -133242,9 +133242,9 @@
     "Sticker | FURIA (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 7.791,
-            "last_30d": 7.7215,
-            "last_90d": 7.794558823529411
+            "last_7d": 7.625,
+            "last_30d": 7.763533333333333,
+            "last_90d": 7.803864864864865
         }
     },
     "Sticker | FURIA (Foil) | Singapore 2026": {
@@ -133465,10 +133465,10 @@
     },
     "Sticker | FURIA (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 14.722800000000001,
-            "last_30d": 14.068893617021278,
-            "last_90d": 15.734548913043474
+            "last_24h": 14.52525,
+            "last_7d": 15.00357142857143,
+            "last_30d": 14.085619999999999,
+            "last_90d": 15.630966666666664
         }
     },
     "Sticker | FURIA (Holo) | Paris 2023": {
@@ -133577,10 +133577,10 @@
     },
     "Sticker | FURIA | Katowice 2019": {
         "steam": {
-            "last_24h": 1.1702499999999998,
-            "last_7d": 1.1788499999999997,
-            "last_30d": 1.0658461538461539,
-            "last_90d": 1.0615999999999999
+            "last_24h": null,
+            "last_7d": 1.2256666666666665,
+            "last_30d": 1.0709059829059833,
+            "last_90d": 1.0581295180722892
         }
     },
     "Sticker | FURIA | Paris 2023": {
@@ -133817,10 +133817,10 @@
     },
     "Sticker | FaZe Clan (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 19.424,
-            "last_7d": 19.424,
-            "last_30d": 20.46511111111111,
-            "last_90d": 27.474444444444437
+            "last_24h": null,
+            "last_7d": 23.03933333333333,
+            "last_30d": 20.80746153846154,
+            "last_90d": 21.810333333333332
         }
     },
     "Sticker | FaZe Clan (Foil) | Krakow 2017": {
@@ -134042,9 +134042,9 @@
     "Sticker | FaZe Clan (Holo) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 6.913888888888889,
-            "last_30d": 7.604725000000002,
-            "last_90d": 7.636496124031008
+            "last_7d": 3.9067999999999996,
+            "last_30d": 4.039567567567568,
+            "last_90d": 4.585039682539682
         }
     },
     "Sticker | FaZe Clan (Holo) | Krakow 2017": {
@@ -134177,10 +134177,10 @@
     },
     "Sticker | FaZe Clan | Katowice 2019": {
         "steam": {
-            "last_24h": 3.465,
-            "last_7d": 3.4271666666666665,
-            "last_30d": 3.435111111111111,
-            "last_90d": 3.6309012345679035
+            "last_24h": null,
+            "last_7d": 3.37975,
+            "last_30d": 2.7343823529411764,
+            "last_90d": 3.3547978723404257
         }
     },
     "Sticker | FaZe Clan | Krakow 2017": {
@@ -135978,9 +135978,9 @@
     "Sticker | Fnatic (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 20.480125,
-            "last_90d": 17.36494285714286
+            "last_7d": 17.142,
+            "last_30d": 15.185999999999998,
+            "last_90d": 14.370888888888889
         }
     },
     "Sticker | Fnatic (Foil) | Krakow 2017": {
@@ -136129,10 +136129,10 @@
     },
     "Sticker | Fnatic (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 5.077,
-            "last_7d": 5.585428571428572,
-            "last_30d": 6.850512820512818,
-            "last_90d": 6.9599857142857156
+            "last_24h": null,
+            "last_7d": 5.319,
+            "last_30d": 5.350129032258063,
+            "last_90d": 6.056079207920791
         }
     },
     "Sticker | Fnatic (Holo) | Krakow 2017": {
@@ -136265,10 +136265,10 @@
     },
     "Sticker | Fnatic | Katowice 2019": {
         "steam": {
-            "last_24h": 2.5015,
-            "last_7d": 2.3057058823529415,
-            "last_30d": 2.4233653846153844,
-            "last_90d": 2.4524556213017745
+            "last_24h": null,
+            "last_7d": 1.9871666666666663,
+            "last_30d": 2.0268999999999995,
+            "last_90d": 2.2252558139534884
         }
     },
     "Sticker | Fnatic | Krakow 2017": {
@@ -136714,7 +136714,7 @@
     "Sticker | G2 Esports (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 11.794,
+            "last_7d": null,
             "last_30d": 11.3058,
             "last_90d": 12.747
         }
@@ -136889,10 +136889,10 @@
     },
     "Sticker | G2 Esports (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.84,
-            "last_7d": 2.6325,
-            "last_30d": 3.0099375,
-            "last_90d": 3.5549374999999994
+            "last_24h": 3.805,
+            "last_7d": 3.0278888888888886,
+            "last_30d": 2.9923611111111112,
+            "last_90d": 3.49965
         }
     },
     "Sticker | G2 Esports (Holo) | Krakow 2017": {
@@ -137009,10 +137009,10 @@
     },
     "Sticker | G2 Esports | Katowice 2019": {
         "steam": {
-            "last_24h": 1.79,
-            "last_7d": 1.8104615384615386,
-            "last_30d": 1.8505428571428577,
-            "last_90d": 1.923555555555556
+            "last_24h": null,
+            "last_7d": 1.814642857142857,
+            "last_30d": 1.833514285714286,
+            "last_90d": 1.9167343750000003
         }
     },
     "Sticker | G2 Esports | Krakow 2017": {
@@ -138115,7 +138115,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": 5.44,
-            "last_30d": 7.130999999999999,
+            "last_30d": 5.44,
             "last_90d": 8.133000000000001
         }
     },
@@ -138177,10 +138177,10 @@
     },
     "Sticker | Golden | Katowice 2019": {
         "steam": {
-            "last_24h": 0.9975,
-            "last_7d": 1.0043333333333335,
-            "last_30d": 0.9924615384615384,
-            "last_90d": 1.1934347826086955
+            "last_24h": null,
+            "last_7d": 1.009,
+            "last_30d": 1.0004545454545453,
+            "last_90d": 1.189977777777778
         }
     },
     "Sticker | Golden | London 2018": {
@@ -138483,7 +138483,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 3.834583333333333,
+            "last_30d": 3.9775000000000005,
             "last_90d": 4.016473684210527
         }
     },
@@ -138529,10 +138529,10 @@
     },
     "Sticker | Grayhound Gaming (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.3914999999999997,
-            "last_7d": 2.3899999999999997,
-            "last_30d": 2.589639999999999,
-            "last_90d": 2.9376553398058243
+            "last_24h": null,
+            "last_7d": 2.3777500000000003,
+            "last_30d": 2.578705128205127,
+            "last_90d": 2.9134637681159408
         }
     },
     "Sticker | Grayhound Gaming (Holo) | Paris 2023": {
@@ -138561,10 +138561,10 @@
     },
     "Sticker | Grayhound Gaming | Katowice 2019": {
         "steam": {
-            "last_24h": 1.004,
-            "last_7d": 0.9933333333333332,
-            "last_30d": 0.8451333333333333,
-            "last_90d": 0.9679574468085108
+            "last_24h": null,
+            "last_7d": 0.9396000000000001,
+            "last_30d": 0.8360000000000001,
+            "last_90d": 0.9576170212765956
         }
     },
     "Sticker | Grayhound Gaming | Paris 2023": {
@@ -139001,10 +139001,10 @@
     },
     "Sticker | GuardiaN (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 3.581,
-            "last_30d": 4.094111111111111,
-            "last_90d": 4.293862068965518
+            "last_24h": 3.98,
+            "last_7d": 3.714,
+            "last_30d": 3.9668749999999995,
+            "last_90d": 4.2834
         }
     },
     "Sticker | GuardiaN (Foil) | Krakow 2017": {
@@ -139051,7 +139051,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 99.351,
+            "last_30d": null,
             "last_90d": 99.351
         }
     },
@@ -139121,10 +139121,10 @@
     },
     "Sticker | GuardiaN | Katowice 2019": {
         "steam": {
-            "last_24h": 0.655,
-            "last_7d": 0.6711250000000001,
-            "last_30d": 0.6619999999999999,
-            "last_90d": 0.7162810457516341
+            "last_24h": 0.666,
+            "last_7d": 0.6671250000000001,
+            "last_30d": 0.6501428571428569,
+            "last_90d": 0.7106688741721854
         }
     },
     "Sticker | GuardiaN | Krakow 2017": {
@@ -140010,9 +140010,9 @@
     "Sticker | HellRaisers (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 29.29133333333333,
-            "last_30d": 25.65642857142857,
-            "last_90d": 25.05772727272727
+            "last_7d": 30.182,
+            "last_30d": 25.98293333333333,
+            "last_90d": 24.74287096774193
         }
     },
     "Sticker | HellRaisers (Foil) | London 2018": {
@@ -140065,10 +140065,10 @@
     },
     "Sticker | HellRaisers (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 9.078,
-            "last_7d": 8.2871,
-            "last_30d": 8.227619999999998,
-            "last_90d": 9.371779527559058
+            "last_24h": null,
+            "last_7d": 9.005,
+            "last_30d": 7.800595238095236,
+            "last_90d": 9.343226562500002
         }
     },
     "Sticker | HellRaisers (Holo) | London 2018": {
@@ -140129,10 +140129,10 @@
     },
     "Sticker | HellRaisers | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 6.317833333333333,
-            "last_30d": 6.21064705882353,
-            "last_90d": 6.73245238095238
+            "last_24h": 6.502,
+            "last_7d": 6.482,
+            "last_30d": 6.222789473684211,
+            "last_90d": 6.713977272727272
         }
     },
     "Sticker | HellRaisers | London 2018": {
@@ -140770,9 +140770,9 @@
     "Sticker | Hiko (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": null,
-            "last_90d": 18.1965
+            "last_7d": 14.881,
+            "last_30d": 14.881,
+            "last_90d": 17.091333333333335
         }
     },
     "Sticker | Hiko (Foil) | MLG Columbus 2016": {
@@ -140818,9 +140818,9 @@
     "Sticker | Hiko | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.955,
-            "last_30d": 0.935875,
-            "last_90d": 0.9441206896551724
+            "last_7d": 1.0306666666666666,
+            "last_30d": 0.9667857142857142,
+            "last_90d": 0.9446734693877554
         }
     },
     "Sticker | Hiko | MLG Columbus 2016": {
@@ -141594,9 +141594,9 @@
     "Sticker | IEM (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 7.818250000000001,
-            "last_30d": 8.734,
-            "last_90d": 10.470910714285713
+            "last_7d": 8.303555555555555,
+            "last_30d": 8.165,
+            "last_90d": 9.43596153846154
         }
     },
     "Sticker | IEM (Foil, Ranked) | Cologne 2026": {
@@ -141649,10 +141649,10 @@
     },
     "Sticker | IEM (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 3.044,
-            "last_7d": 3.5728888888888886,
-            "last_30d": 3.6521702127659577,
-            "last_90d": 4.032380090497738
+            "last_24h": 3.163,
+            "last_7d": 2.9433448275862073,
+            "last_30d": 3.18278125,
+            "last_90d": 3.6876285714285695
         }
     },
     "Sticker | IEM (Holo) | Rio 2022": {
@@ -141681,10 +141681,10 @@
     },
     "Sticker | IEM | Katowice 2019": {
         "steam": {
-            "last_24h": 2.926,
-            "last_7d": 2.545,
-            "last_30d": 2.799939393939394,
-            "last_90d": 3.083957831325302
+            "last_24h": 2.55,
+            "last_7d": 2.4306666666666663,
+            "last_30d": 2.49084,
+            "last_90d": 2.8847625899280587
         }
     },
     "Sticker | IEM | Rio 2022": {
@@ -142019,7 +142019,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 4.049,
+            "last_30d": null,
             "last_90d": 4.126
         }
     },
@@ -142066,9 +142066,9 @@
     "Sticker | ISSAA | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 0.42100000000000004,
-            "last_90d": 0.477659574468085
+            "last_7d": 0.3722,
+            "last_30d": 0.4032857142857142,
+            "last_90d": 0.4479038461538461
         }
     },
     "Sticker | Immortals (Foil) | Krakow 2017": {
@@ -143066,7 +143066,7 @@
     "Sticker | JUGi (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 5.76,
+            "last_7d": 6.37,
             "last_30d": 5.76,
             "last_90d": 4.885
         }
@@ -143098,9 +143098,9 @@
     "Sticker | JUGi | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.4708,
-            "last_30d": 0.48353333333333326,
-            "last_90d": 0.5642340425531915
+            "last_7d": 0.539,
+            "last_30d": 0.47842857142857137,
+            "last_90d": 0.5610652173913043
         }
     },
     "Sticker | JUST (Glitter) | Copenhagen 2024": {
@@ -143178,7 +143178,7 @@
     "Sticker | JW (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 4.064,
+            "last_7d": null,
             "last_30d": 3.137,
             "last_90d": 3.400928571428571
         }
@@ -143281,10 +143281,10 @@
     },
     "Sticker | JW | Katowice 2019": {
         "steam": {
-            "last_24h": 0.483,
-            "last_7d": 0.4586666666666666,
-            "last_30d": 0.54745,
-            "last_90d": 0.6636623376623376
+            "last_24h": 0.44299999999999995,
+            "last_7d": 0.4557368421052631,
+            "last_30d": 0.5016875000000001,
+            "last_90d": 0.6311648351648352
         }
     },
     "Sticker | JW | Krakow 2017": {
@@ -143586,9 +143586,9 @@
     "Sticker | Jame (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 10.63,
-            "last_90d": 10.140583333333334
+            "last_7d": 9.90925,
+            "last_30d": 8.7005,
+            "last_90d": 8.478809523809524
         }
     },
     "Sticker | Jame (Foil) | Singapore 2026": {
@@ -143881,10 +143881,10 @@
     },
     "Sticker | Jame | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.8431999999999998,
-            "last_30d": 0.9049411764705884,
-            "last_90d": 1.0044108527131783
+            "last_24h": 0.5075000000000001,
+            "last_7d": 0.5133333333333333,
+            "last_30d": 0.5281250000000001,
+            "last_90d": 0.6073333333333333
         }
     },
     "Sticker | Jame | Rio 2022": {
@@ -144570,9 +144570,9 @@
     "Sticker | KRIMZ (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.645,
+            "last_7d": null,
             "last_30d": 2.2095,
-            "last_90d": 2.4922500000000003
+            "last_90d": 2.458466666666667
         }
     },
     "Sticker | KRIMZ (Foil) | Krakow 2017": {
@@ -144769,10 +144769,10 @@
     },
     "Sticker | KRIMZ | Katowice 2019": {
         "steam": {
-            "last_24h": 0.32,
-            "last_7d": 0.32,
-            "last_30d": 0.3040869565217391,
-            "last_90d": 0.3680000000000001
+            "last_24h": null,
+            "last_7d": 0.2986666666666667,
+            "last_30d": 0.3033478260869565,
+            "last_90d": 0.3630877192982457
         }
     },
     "Sticker | KRIMZ | Krakow 2017": {
@@ -146026,9 +146026,9 @@
     "Sticker | KrizzeN (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 3.7332,
-            "last_90d": 3.4204799999999995
+            "last_7d": 2.588,
+            "last_30d": 2.659333333333333,
+            "last_90d": 2.633
         }
     },
     "Sticker | KrizzeN (Gold) | Boston 2018": {
@@ -146043,8 +146043,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 22.485,
-            "last_90d": 25.8525
+            "last_30d": null,
+            "last_90d": 26.703
         }
     },
     "Sticker | KrizzeN | Boston 2018": {
@@ -146058,9 +146058,9 @@
     "Sticker | KrizzeN | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.5891612903225806,
-            "last_30d": 0.5760851063829786,
-            "last_90d": 0.49580869565217406
+            "last_7d": 0.2802,
+            "last_30d": 0.27541176470588236,
+            "last_90d": 0.3095781249999999
         }
     },
     "Sticker | Kursy (Embroidered) | Budapest 2025": {
@@ -148419,8 +148419,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 5.0195,
-            "last_90d": 5.2156
+            "last_30d": 3.9215,
+            "last_90d": 4.6535
         }
     },
     "Sticker | MAJ3R (Foil, Ranked) | Cologne 2026": {
@@ -148578,9 +148578,9 @@
     "Sticker | MAJ3R | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.61,
-            "last_30d": 1.4933333333333334,
-            "last_90d": 1.6235000000000002
+            "last_7d": 1.2155,
+            "last_30d": 1.5000000000000002,
+            "last_90d": 1.5258235294117646
         }
     },
     "Sticker | MATYS (Embroidered) | Budapest 2025": {
@@ -148881,10 +148881,10 @@
     },
     "Sticker | MIBR (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.11,
-            "last_7d": 2.6523749999999997,
-            "last_30d": 2.669421052631579,
-            "last_90d": 2.739793103448276
+            "last_24h": 2.706666666666667,
+            "last_7d": 2.6415,
+            "last_30d": 2.6836428571428574,
+            "last_90d": 2.736703296703296
         }
     },
     "Sticker | MIBR (Holo) | London 2018": {
@@ -148961,10 +148961,10 @@
     },
     "Sticker | MIBR | Katowice 2019": {
         "steam": {
-            "last_24h": 1.462,
-            "last_7d": 1.450888888888889,
-            "last_30d": 1.4291315789473682,
-            "last_90d": 1.4501120000000003
+            "last_24h": 1.345,
+            "last_7d": 1.345,
+            "last_30d": 1.4160512820512816,
+            "last_90d": 1.4471796875
         }
     },
     "Sticker | MIBR | London 2018": {
@@ -149570,9 +149570,9 @@
     "Sticker | Magisk (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 3.9475,
-            "last_30d": 3.5799999999999996,
-            "last_90d": 3.9890952380952394
+            "last_7d": 3.683,
+            "last_30d": 3.776,
+            "last_90d": 3.8958124999999995
         }
     },
     "Sticker | Magisk (Foil) | Krakow 2017": {
@@ -149586,9 +149586,9 @@
     "Sticker | Magisk (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 11.92,
-            "last_30d": 11.92,
-            "last_90d": 12.135
+            "last_7d": 8.945,
+            "last_30d": 10.432500000000001,
+            "last_90d": 11.071666666666667
         }
     },
     "Sticker | Magisk (Glitter) | Antwerp 2022": {
@@ -149658,9 +149658,9 @@
     "Sticker | Magisk (Gold) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 42.862,
-            "last_90d": 42.667
+            "last_7d": 64.859,
+            "last_30d": 64.859,
+            "last_90d": 57.526666666666664
         }
     },
     "Sticker | Magisk (Gold) | Krakow 2017": {
@@ -149793,10 +149793,10 @@
     },
     "Sticker | Magisk | Katowice 2019": {
         "steam": {
-            "last_24h": 0.45,
-            "last_7d": 0.44275,
-            "last_30d": 0.4278461538461538,
-            "last_90d": 0.501846153846154
+            "last_24h": 0.469,
+            "last_7d": 0.47219999999999995,
+            "last_30d": 0.4556896551724137,
+            "last_90d": 0.46466666666666673
         }
     },
     "Sticker | Magisk | Krakow 2017": {
@@ -149809,10 +149809,10 @@
     },
     "Sticker | Magisk | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.872,
-            "last_30d": 0.892125,
-            "last_90d": 0.8866923076923077
+            "last_24h": 0.87,
+            "last_7d": 0.87,
+            "last_30d": 0.8896666666666666,
+            "last_90d": 0.8936923076923077
         }
     },
     "Sticker | Magisk | Paris 2023": {
@@ -151282,7 +151282,7 @@
     "Sticker | NAF | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.55575,
+            "last_7d": 1.755,
             "last_30d": 1.5112,
             "last_90d": 1.4245555555555558
         }
@@ -152106,9 +152106,9 @@
     "Sticker | NRG (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.1326,
+            "last_7d": 8.15,
             "last_30d": 7.6221000000000005,
-            "last_90d": 6.88221212121212
+            "last_90d": 7.132115384615384
         }
     },
     "Sticker | NRG (Foil, Ranked) | Cologne 2026": {
@@ -152177,10 +152177,10 @@
     },
     "Sticker | NRG (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 1.547,
-            "last_7d": 1.8948181818181817,
-            "last_30d": 1.848590909090909,
-            "last_90d": 2.134082125603865
+            "last_24h": 1.67,
+            "last_7d": 1.590714285714286,
+            "last_30d": 1.8156804123711339,
+            "last_90d": 2.0689313725490197
         }
     },
     "Sticker | NRG (Holo, Ranked) | Cologne 2026": {
@@ -152225,10 +152225,10 @@
     },
     "Sticker | NRG | Katowice 2019": {
         "steam": {
-            "last_24h": 1.537,
-            "last_7d": 1.5425,
-            "last_30d": 1.440969696969697,
-            "last_90d": 1.6960833333333334
+            "last_24h": null,
+            "last_7d": 1.5416666666666667,
+            "last_30d": 1.416,
+            "last_90d": 1.6756949152542375
         }
     },
     "Sticker | Nademan": {
@@ -152338,9 +152338,9 @@
     "Sticker | Natus Vincere (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 12.319333333333333,
-            "last_30d": 10.908249999999999,
-            "last_90d": 11.444500000000001
+            "last_7d": null,
+            "last_30d": 10.671714285714286,
+            "last_90d": 11.150166666666665
         }
     },
     "Sticker | Natus Vincere (Foil) | Krakow 2017": {
@@ -152633,10 +152633,10 @@
     },
     "Sticker | Natus Vincere (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 6.274,
-            "last_7d": 6.732166666666667,
-            "last_30d": 6.5715,
-            "last_90d": 7.824219047619049
+            "last_24h": null,
+            "last_7d": 6.5281666666666665,
+            "last_30d": 6.533296296296296,
+            "last_90d": 7.7824476190476215
         }
     },
     "Sticker | Natus Vincere (Holo) | Krakow 2017": {
@@ -152834,9 +152834,9 @@
     "Sticker | Natus Vincere | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.6839,
-            "last_30d": 1.5500266666666664,
-            "last_90d": 1.632036764705883
+            "last_7d": 1.6985555555555556,
+            "last_30d": 1.5706867469879517,
+            "last_90d": 1.6239047619047626
         }
     },
     "Sticker | Natus Vincere | Krakow 2017": {
@@ -153338,9 +153338,9 @@
     "Sticker | NiKo (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 17.87875,
-            "last_30d": 16.543833333333332,
-            "last_90d": 21.641
+            "last_7d": 19.255499999999998,
+            "last_30d": 17.125571428571426,
+            "last_90d": 20.85792857142857
         }
     },
     "Sticker | NiKo (Foil) | Krakow 2017": {
@@ -153722,9 +153722,9 @@
     "Sticker | NiKo | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 4.0920000000000005,
-            "last_30d": 3.8027407407407403,
-            "last_90d": 3.953689655172414
+            "last_7d": 4.61,
+            "last_30d": 4.044,
+            "last_90d": 3.9848275862068965
         }
     },
     "Sticker | NiKo | Krakow 2017": {
@@ -153842,9 +153842,9 @@
     "Sticker | Nifty (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 6.029,
-            "last_90d": 7.260999999999998
+            "last_7d": 5.523,
+            "last_30d": 5.020666666666667,
+            "last_90d": 6.243625
         }
     },
     "Sticker | Nifty (Gold) | Boston 2018": {
@@ -153859,8 +153859,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": null,
-            "last_90d": null
+            "last_30d": 100,
+            "last_90d": 100
         }
     },
     "Sticker | Nifty | Boston 2018": {
@@ -153873,10 +153873,10 @@
     },
     "Sticker | Nifty | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 1.58975,
-            "last_30d": 1.8239999999999996,
-            "last_90d": 2.4315882352941176
+            "last_24h": 1.364,
+            "last_7d": 1.475,
+            "last_30d": 1.5368461538461538,
+            "last_90d": 2.1300000000000003
         }
     },
     "Sticker | Night Lords 1": {
@@ -154161,10 +154161,10 @@
     },
     "Sticker | Ninjas in Pyjamas (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 5.355,
-            "last_7d": 5.355,
-            "last_30d": 6.2515,
-            "last_90d": 6.079652777777779
+            "last_24h": null,
+            "last_7d": 5.732777777777778,
+            "last_30d": 6.094333333333334,
+            "last_90d": 6.049961538461541
         }
     },
     "Sticker | Ninjas in Pyjamas (Holo) | London 2018": {
@@ -154298,9 +154298,9 @@
     "Sticker | Ninjas in Pyjamas | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.476222222222222,
-            "last_30d": 2.222135135135135,
-            "last_90d": 2.160603448275863
+            "last_7d": 2.556,
+            "last_30d": 2.263138888888889,
+            "last_90d": 2.173214285714287
         }
     },
     "Sticker | Ninjas in Pyjamas | London 2018": {
@@ -157041,10 +157041,10 @@
     },
     "Sticker | RUSH (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 17.062,
-            "last_7d": 16.386400000000002,
-            "last_30d": 14.31266666666667,
-            "last_90d": 13.173764705882355
+            "last_24h": 17.07,
+            "last_7d": 16.898000000000003,
+            "last_30d": 14.4685,
+            "last_90d": 13.390222222222224
         }
     },
     "Sticker | RUSH (Foil) | London 2018": {
@@ -157067,7 +157067,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 24.327,
+            "last_30d": null,
             "last_90d": 24.327
         }
     },
@@ -157105,10 +157105,10 @@
     },
     "Sticker | RUSH | Katowice 2019": {
         "steam": {
-            "last_24h": 16.39,
-            "last_7d": 18.68,
-            "last_30d": 10.686442307692305,
-            "last_90d": 8.584883720930232
+            "last_24h": 13.384,
+            "last_7d": 15.942454545454545,
+            "last_30d": 11.222490909090906,
+            "last_90d": 8.98790909090909
         }
     },
     "Sticker | RUSH | London 2018": {
@@ -157427,8 +157427,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": 4.7672,
-            "last_30d": 5.425800000000001,
-            "last_90d": 5.927442307692306
+            "last_30d": 5.382210526315791,
+            "last_90d": 5.899939999999998
         }
     },
     "Sticker | Renegades (Foil) | London 2018": {
@@ -157513,10 +157513,10 @@
     },
     "Sticker | Renegades (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 1.508,
-            "last_7d": 1.4683000000000002,
-            "last_30d": 1.567949152542373,
-            "last_90d": 1.8821382978723409
+            "last_24h": null,
+            "last_7d": 1.506733333333333,
+            "last_30d": 1.5736825396825393,
+            "last_90d": 1.8538907103825146
         }
     },
     "Sticker | Renegades (Holo) | London 2018": {
@@ -157577,10 +157577,10 @@
     },
     "Sticker | Renegades | Katowice 2019": {
         "steam": {
-            "last_24h": 0.857,
-            "last_7d": 0.9164999999999999,
-            "last_30d": 1.0338695652173915,
-            "last_90d": 1.0930769230769228
+            "last_24h": null,
+            "last_7d": 0.9123636363636365,
+            "last_30d": 1.0318260869565217,
+            "last_90d": 1.085056603773585
         }
     },
     "Sticker | Renegades | London 2018": {
@@ -157675,7 +157675,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 2.08625,
+            "last_30d": 2.149,
             "last_90d": 2.4735263157894742
         }
     },
@@ -157683,7 +157683,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 15.3642,
+            "last_30d": 15.355333333333334,
             "last_90d": 14.089125
         }
     },
@@ -157729,18 +157729,18 @@
     },
     "Sticker | Rickeh | Katowice 2019": {
         "steam": {
-            "last_24h": 0.25,
-            "last_7d": 0.24420000000000003,
-            "last_30d": 0.24585294117647058,
-            "last_90d": 0.3239325842696628
+            "last_24h": 0.24,
+            "last_7d": 0.24641666666666664,
+            "last_30d": 0.2442368421052631,
+            "last_90d": 0.3195913978494623
         }
     },
     "Sticker | Rickeh | London 2018": {
         "steam": {
             "last_24h": null,
             "last_7d": 0.9899999999999999,
-            "last_30d": 1.0469999999999997,
-            "last_90d": 1.2662285714285717
+            "last_30d": 1.0328749999999998,
+            "last_90d": 1.278117647058824
         }
     },
     "Sticker | Rising Skull": {
@@ -159169,17 +159169,17 @@
     },
     "Sticker | ShahZaM (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 2.643,
-            "last_30d": 2.5256,
-            "last_90d": 2.4455161290322582
+            "last_24h": 2.64,
+            "last_7d": 2.6414999999999997,
+            "last_30d": 2.6456000000000004,
+            "last_90d": 2.443483870967742
         }
     },
     "Sticker | ShahZaM (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 5.199666666666666,
+            "last_30d": null,
             "last_90d": 5.461500000000001
         }
     },
@@ -159233,18 +159233,18 @@
     },
     "Sticker | ShahZaM | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.3038,
-            "last_30d": 0.2925499999999999,
-            "last_90d": 0.34158888888888883
+            "last_24h": 0.246,
+            "last_7d": 0.278125,
+            "last_30d": 0.28667999999999993,
+            "last_90d": 0.33701052631578937
         }
     },
     "Sticker | ShahZaM | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.43500000000000005,
-            "last_30d": 0.4815555555555555,
-            "last_90d": 0.5425428571428572
+            "last_7d": 0.48350000000000004,
+            "last_30d": 0.4588750000000001,
+            "last_90d": 0.5123437499999999
         }
     },
     "Sticker | Shaolin": {
@@ -159449,10 +159449,10 @@
     },
     "Sticker | SicK (Foil) | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 14.4975,
-            "last_30d": 14.4555,
-            "last_90d": 13.6233
+            "last_24h": 11.782,
+            "last_7d": 13.592333333333334,
+            "last_30d": 13.9208,
+            "last_90d": 13.455909090909092
         }
     },
     "Sticker | SicK (Gold) | Berlin 2019": {
@@ -159499,8 +159499,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 0.8507,
-            "last_90d": 0.8483235294117647
+            "last_30d": 0.8520000000000001,
+            "last_90d": 0.8494062499999999
         }
     },
     "Sticker | Sico (Foil) | Berlin 2019": {
@@ -159970,9 +159970,9 @@
     "Sticker | Snappi (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.3065,
+            "last_7d": 7.693,
             "last_30d": 8.099666666666666,
-            "last_90d": 8.486777777777778
+            "last_90d": 8.461125000000001
         }
     },
     "Sticker | Snappi (Glitter) | Antwerp 2022": {
@@ -160089,10 +160089,10 @@
     },
     "Sticker | Snappi | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.4523333333333333,
-            "last_30d": 0.4818823529411765,
-            "last_90d": 0.6351612903225805
+            "last_24h": 0.48,
+            "last_7d": 0.4756666666666666,
+            "last_30d": 0.4817777777777778,
+            "last_90d": 0.6294098360655737
         }
     },
     "Sticker | Snappi | Paris 2023": {
@@ -162466,9 +162466,9 @@
     "Sticker | TACO (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.293,
-            "last_30d": 8.151499999999999,
-            "last_90d": 8.151499999999999
+            "last_7d": 11.052333333333332,
+            "last_30d": 10.29175,
+            "last_90d": 10.29175
         }
     },
     "Sticker | TACO (Foil) | MLG Columbus 2016": {
@@ -162593,10 +162593,10 @@
     },
     "Sticker | TACO | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 1.602,
-            "last_30d": 1.4363333333333335,
-            "last_90d": 1.4009999999999998
+            "last_24h": 1.573,
+            "last_7d": 1.573,
+            "last_30d": 1.5253333333333334,
+            "last_90d": 1.4201111111111109
         }
     },
     "Sticker | TACO | MLG Columbus 2016": {
@@ -164026,9 +164026,9 @@
     "Sticker | Team Liquid (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 12.054666666666668,
-            "last_30d": 12.061571428571426,
-            "last_90d": 14.531
+            "last_7d": null,
+            "last_30d": 11.3085,
+            "last_90d": 12.78725
         }
     },
     "Sticker | Team Liquid (Foil) | London 2018": {
@@ -164249,10 +164249,10 @@
     },
     "Sticker | Team Liquid (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 6.98,
-            "last_7d": 6.567214285714286,
-            "last_30d": 6.567161290322581,
-            "last_90d": 7.340569620253163
+            "last_24h": null,
+            "last_7d": 6.942222222222223,
+            "last_30d": 6.589103448275862,
+            "last_90d": 7.283729729729729
         }
     },
     "Sticker | Team Liquid (Holo) | London 2018": {
@@ -164393,10 +164393,10 @@
     },
     "Sticker | Team Liquid | Katowice 2019": {
         "steam": {
-            "last_24h": 1.7728000000000002,
-            "last_7d": 1.8124000000000002,
-            "last_30d": 2.0661176470588236,
-            "last_90d": 2.3858275862068963
+            "last_24h": 1.797,
+            "last_7d": 1.8146428571428572,
+            "last_30d": 1.9718285714285713,
+            "last_90d": 2.342712765957447
         }
     },
     "Sticker | Team Liquid | London 2018": {
@@ -164513,10 +164513,10 @@
     },
     "Sticker | Team Spirit (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": 21.030666666666665,
-            "last_90d": 29.112550000000006
+            "last_24h": 26.425,
+            "last_7d": 26.425,
+            "last_30d": 23.919749999999997,
+            "last_90d": 26.647117647058824
         }
     },
     "Sticker | Team Spirit (Foil) | London 2018": {
@@ -164690,9 +164690,9 @@
     "Sticker | Team Spirit (Holo) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 17.331,
-            "last_30d": 18.01637037037037,
-            "last_90d": 19.45604255319149
+            "last_7d": 17.014000000000003,
+            "last_30d": 17.098541666666666,
+            "last_90d": 19.26489010989011
         }
     },
     "Sticker | Team Spirit (Holo) | London 2018": {
@@ -164778,9 +164778,9 @@
     "Sticker | Team Spirit | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 5.7574,
+            "last_7d": 5.664,
             "last_30d": 6.2704,
-            "last_90d": 6.857226415094339
+            "last_90d": 6.863903846153846
         }
     },
     "Sticker | Team Spirit | London 2018": {
@@ -166050,7 +166050,7 @@
     "Sticker | Twistzz (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 25.687,
+            "last_7d": null,
             "last_30d": 25.687,
             "last_90d": 34.478500000000004
         }
@@ -166284,7 +166284,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 4.9437500000000005
+            "last_90d": 4.97
         }
     },
     "Sticker | Twistzz | Paris 2023": {
@@ -166338,9 +166338,9 @@
     "Sticker | Tyloo (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 14.11,
-            "last_30d": 10.879222222222221,
-            "last_90d": 12.381736842105262
+            "last_7d": null,
+            "last_30d": 10.826666666666666,
+            "last_90d": 12.401277777777779
         }
     },
     "Sticker | Tyloo (Foil) | London 2018": {
@@ -166385,10 +166385,10 @@
     },
     "Sticker | Tyloo (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 6.29175,
-            "last_30d": 5.421192307692308,
-            "last_90d": 6.766212765957448
+            "last_24h": 5.094,
+            "last_7d": 5.777666666666668,
+            "last_30d": 5.432888888888889,
+            "last_90d": 6.744770833333335
         }
     },
     "Sticker | Tyloo (Holo) | London 2018": {
@@ -166425,10 +166425,10 @@
     },
     "Sticker | Tyloo | Katowice 2019": {
         "steam": {
-            "last_24h": 1.184,
-            "last_7d": 1.1127916666666668,
-            "last_30d": 1.1441969696969696,
-            "last_90d": 1.2423333333333335
+            "last_24h": 1.11,
+            "last_7d": 1.1946363636363637,
+            "last_30d": 1.144142857142857,
+            "last_90d": 1.2331302325581397
         }
     },
     "Sticker | Tyloo | London 2018": {
@@ -166537,10 +166537,10 @@
     },
     "Sticker | USTILO | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": 1.547,
-            "last_90d": 1.6801142857142857
+            "last_24h": 1.9,
+            "last_7d": 1.9,
+            "last_30d": 1.6206363636363634,
+            "last_90d": 1.6516176470588235
         }
     },
     "Sticker | Ultramarines": {
@@ -166859,7 +166859,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": 17.805999999999997,
-            "last_30d": 18.959857142857143,
+            "last_30d": 18.419999999999998,
             "last_90d": 19.08758823529412
         }
     },
@@ -166889,10 +166889,10 @@
     },
     "Sticker | Vega Squadron (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 9.462,
-            "last_30d": 8.45244,
-            "last_90d": 9.240653846153846
+            "last_24h": 9.614,
+            "last_7d": 9.149199999999999,
+            "last_30d": 8.45084,
+            "last_90d": 9.207444444444443
         }
     },
     "Sticker | Vega Squadron (Holo) | Krakow 2017": {
@@ -166921,10 +166921,10 @@
     },
     "Sticker | Vega Squadron | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 4.594,
-            "last_30d": 4.505428571428571,
-            "last_90d": 4.440814814814815
+            "last_24h": 5.015,
+            "last_7d": 4.96775,
+            "last_30d": 4.6735454545454544,
+            "last_90d": 4.518133333333333
         }
     },
     "Sticker | Vega Squadron | Krakow 2017": {
@@ -166970,25 +166970,25 @@
     "Sticker | ViCi Gaming (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 11.4974,
-            "last_90d": 13.518777777777776
+            "last_7d": 12.0075,
+            "last_30d": 11.643142857142859,
+            "last_90d": 13.566239999999999
         }
     },
     "Sticker | ViCi Gaming (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 12.439333333333332,
-            "last_7d": 12.557846153846155,
-            "last_30d": 12.801309090909088,
-            "last_90d": 13.432134328358208
+            "last_24h": 11.254999999999999,
+            "last_7d": 12.11657142857143,
+            "last_30d": 12.776274509803923,
+            "last_90d": 13.391239130434784
         }
     },
     "Sticker | ViCi Gaming | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 3.1043000000000003,
-            "last_30d": 2.9394583333333326,
-            "last_90d": 3.3446470588235293
+            "last_24h": 3.109,
+            "last_7d": 3.1073,
+            "last_30d": 2.9795624999999997,
+            "last_90d": 3.3111600000000005
         }
     },
     "Sticker | Vice Cursor": {
@@ -167490,9 +167490,9 @@
     "Sticker | Vitality (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 7.269,
-            "last_30d": 6.971923076923077,
-            "last_90d": 8.62876923076923
+            "last_7d": 7.52,
+            "last_30d": 7.582833333333333,
+            "last_90d": 8.534447368421052
         }
     },
     "Sticker | Vitality (Foil) | Singapore 2026": {
@@ -167714,9 +167714,9 @@
     "Sticker | Vitality (Holo) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.3772857142857142,
-            "last_30d": 2.420315789473684,
-            "last_90d": 2.70611570247934
+            "last_7d": 1.919818181818182,
+            "last_30d": 1.949901408450704,
+            "last_90d": 2.340999999999999
         }
     },
     "Sticker | Vitality (Holo) | Paris 2023": {
@@ -167825,10 +167825,10 @@
     },
     "Sticker | Vitality | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 1.444,
-            "last_30d": 1.4897777777777779,
-            "last_90d": 2.1416875
+            "last_24h": 1.39,
+            "last_7d": 1.39,
+            "last_30d": 1.4131428571428573,
+            "last_90d": 1.9160000000000001
         }
     },
     "Sticker | Vitality | Paris 2023": {
@@ -168513,10 +168513,10 @@
     },
     "Sticker | Winstrike Team (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 6.672,
-            "last_7d": 6.64,
-            "last_30d": 7.858333333333333,
-            "last_90d": 7.687052631578948
+            "last_24h": null,
+            "last_7d": 6.214499999999999,
+            "last_30d": 6.426461538461538,
+            "last_90d": 7.08057142857143
         }
     },
     "Sticker | Winstrike Team (Foil) | London 2018": {
@@ -168529,10 +168529,10 @@
     },
     "Sticker | Winstrike Team (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.3553,
-            "last_7d": 2.5287241379310346,
-            "last_30d": 2.8767837837837837,
-            "last_90d": 3.2155983935742958
+            "last_24h": 2.1402,
+            "last_7d": 1.868,
+            "last_30d": 2.0834190476190484,
+            "last_90d": 2.7747640449438196
         }
     },
     "Sticker | Winstrike Team (Holo) | London 2018": {
@@ -168545,10 +168545,10 @@
     },
     "Sticker | Winstrike Team | Katowice 2019": {
         "steam": {
-            "last_24h": 1.311,
-            "last_7d": 1.31,
-            "last_30d": 1.4262500000000002,
-            "last_90d": 1.4077999999999997
+            "last_24h": null,
+            "last_7d": 1.1219999999999999,
+            "last_30d": 1.2092857142857145,
+            "last_90d": 1.3488249999999997
         }
     },
     "Sticker | Winstrike Team | London 2018": {
@@ -168834,9 +168834,9 @@
     "Sticker | XANTARES (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 9.721,
-            "last_30d": 10.537363636363636,
-            "last_90d": 10.079565217391309
+            "last_7d": 7.877,
+            "last_30d": 6.953636363636363,
+            "last_90d": 7.2342666666666675
         }
     },
     "Sticker | XANTARES (Foil) | London 2018": {
@@ -168932,7 +168932,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 97.49
+            "last_90d": 149.982
         }
     },
     "Sticker | XANTARES (Gold) | London 2018": {
@@ -169057,10 +169057,10 @@
     },
     "Sticker | XANTARES | Katowice 2019": {
         "steam": {
-            "last_24h": 1.99,
-            "last_7d": 1.8537142857142854,
-            "last_30d": 2.0368181818181816,
-            "last_90d": 2.057914529914529
+            "last_24h": 1.5650000000000002,
+            "last_7d": 1.5977142857142856,
+            "last_30d": 1.6432692307692305,
+            "last_90d": 1.6726229508196717
         }
     },
     "Sticker | XANTARES | London 2018": {
@@ -169162,8 +169162,8 @@
     "Sticker | Xizt (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.6295,
-            "last_30d": 1.6940555555555552,
+            "last_7d": null,
+            "last_30d": 1.6953125,
             "last_90d": 1.9669333333333334
         }
     },
@@ -169188,7 +169188,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": 29.482333333333333,
-            "last_90d": 28.22
+            "last_90d": 28.4505
         }
     },
     "Sticker | Xizt (Gold) | London 2018": {
@@ -169225,10 +169225,10 @@
     },
     "Sticker | Xizt | Katowice 2019": {
         "steam": {
-            "last_24h": 0.3155,
-            "last_7d": 0.2968,
-            "last_30d": 0.3007500000000001,
-            "last_90d": 0.34920454545454543
+            "last_24h": null,
+            "last_7d": 0.3114,
+            "last_30d": 0.30364705882352944,
+            "last_90d": 0.34619047619047616
         }
     },
     "Sticker | Xizt | London 2018": {
@@ -169330,9 +169330,9 @@
     "Sticker | Xyp9x (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.67,
-            "last_30d": 2.6718,
-            "last_90d": 2.903
+            "last_7d": 2.43,
+            "last_30d": 2.5171666666666668,
+            "last_90d": 2.7981562500000003
         }
     },
     "Sticker | Xyp9x (Foil) | Krakow 2017": {
@@ -169481,10 +169481,10 @@
     },
     "Sticker | Xyp9x | Katowice 2019": {
         "steam": {
-            "last_24h": 0.34766666666666673,
-            "last_7d": 0.32125,
-            "last_30d": 0.36807894736842095,
-            "last_90d": 0.38513793103448263
+            "last_24h": 0.3165,
+            "last_7d": 0.31276470588235294,
+            "last_30d": 0.3238837209302326,
+            "last_90d": 0.3667445255474453
         }
     },
     "Sticker | Xyp9x | Krakow 2017": {
@@ -169498,9 +169498,9 @@
     "Sticker | Xyp9x | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.301,
+            "last_7d": null,
             "last_30d": 1.2499333333333336,
-            "last_90d": 1.1022666666666672
+            "last_90d": 1.1237500000000002
         }
     },
     "Sticker | Xyp9x | MLG Columbus 2016": {
@@ -171612,7 +171612,7 @@
             "last_24h": null,
             "last_7d": 3.5375,
             "last_30d": 3.5502000000000002,
-            "last_90d": 4.4656521739130435
+            "last_90d": 4.401285714285714
         }
     },
     "Sticker | allu (Foil) | Krakow 2017": {
@@ -171681,10 +171681,10 @@
     },
     "Sticker | allu | Katowice 2019": {
         "steam": {
-            "last_24h": 0.621,
-            "last_7d": 0.5992,
-            "last_30d": 0.5747407407407409,
-            "last_90d": 0.8427040816326529
+            "last_24h": null,
+            "last_7d": 0.65,
+            "last_30d": 0.5832857142857143,
+            "last_90d": 0.8477216494845358
         }
     },
     "Sticker | allu | Krakow 2017": {
@@ -172755,7 +172755,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 8.664,
+            "last_30d": 8.701,
             "last_90d": 9.15488888888889
         }
     },
@@ -172842,9 +172842,9 @@
     "Sticker | autimatic | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.1476000000000002,
-            "last_30d": 1.3649259259259259,
-            "last_90d": 1.4575222222222217
+            "last_7d": 1.1035999999999997,
+            "last_30d": 1.378,
+            "last_90d": 1.4608977272727268
         }
     },
     "Sticker | autimatic | Krakow 2017": {
@@ -174410,9 +174410,9 @@
     "Sticker | bondik (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 28.754,
+            "last_7d": null,
             "last_30d": 28.754,
-            "last_90d": 29.933999999999997
+            "last_90d": 29.16975
         }
     },
     "Sticker | bondik (Foil) | MLG Columbus 2016": {
@@ -174474,9 +174474,9 @@
     "Sticker | bondik | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 5.843,
-            "last_90d": 5.9698125
+            "last_7d": 6.041,
+            "last_30d": 5.591799999999999,
+            "last_90d": 5.791833333333334
         }
     },
     "Sticker | bondik | MLG Columbus 2016": {
@@ -175034,9 +175034,9 @@
     "Sticker | buster (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 5.711,
-            "last_30d": 5.426,
-            "last_90d": 5.619416666666667
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": 4.716615384615385
         }
     },
     "Sticker | buster (Glitter) | Antwerp 2022": {
@@ -175075,8 +175075,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 22.97,
-            "last_90d": 25.985
+            "last_30d": 42.91,
+            "last_90d": 42.91
         }
     },
     "Sticker | buster (Gold) | Stockholm 2021": {
@@ -175129,10 +175129,10 @@
     },
     "Sticker | buster | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.578,
-            "last_30d": 0.7525454545454546,
-            "last_90d": 0.714939024390244
+            "last_24h": 0.5,
+            "last_7d": 0.4618333333333333,
+            "last_30d": 0.4992142857142858,
+            "last_90d": 0.5193846153846153
         }
     },
     "Sticker | buster | Stockholm 2021": {
@@ -175409,10 +175409,10 @@
     },
     "Sticker | cadiaN | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 2.93,
-            "last_30d": 2.6311666666666667,
-            "last_90d": 2.570772727272727
+            "last_24h": 2.2,
+            "last_7d": 2.4533333333333336,
+            "last_30d": 2.527125,
+            "last_90d": 2.5416086956521737
         }
     },
     "Sticker | cadiaN | Paris 2023": {
@@ -175492,7 +175492,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 8.881333333333332
+            "last_90d": 7.6925
         }
     },
     "Sticker | cajunb (Foil) | MLG Columbus 2016": {
@@ -175578,9 +175578,9 @@
     "Sticker | cajunb | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.607,
-            "last_30d": 0.5569999999999999,
-            "last_90d": 0.6403076923076922
+            "last_7d": 0.6,
+            "last_30d": 0.5656,
+            "last_90d": 0.6229999999999999
         }
     },
     "Sticker | cajunb | MLG Columbus 2016": {
@@ -176850,9 +176850,9 @@
     "Sticker | compLexity Gaming (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 24.2775,
-            "last_30d": 30.12857142857143,
-            "last_90d": 35.60225
+            "last_7d": 28.07,
+            "last_30d": 26.59033333333333,
+            "last_90d": 26.453750000000003
         }
     },
     "Sticker | compLexity Gaming (Foil) | London 2018": {
@@ -176881,10 +176881,10 @@
     },
     "Sticker | compLexity Gaming (Holo) | Katowice 2019": {
         "steam": {
-            "last_24h": 3.9375,
-            "last_7d": 4.3755,
-            "last_30d": 5.197346153846153,
-            "last_90d": 6.002341772151898
+            "last_24h": 3.656,
+            "last_7d": 4.328799999999999,
+            "last_30d": 4.147708333333334,
+            "last_90d": 5.3396388888888895
         }
     },
     "Sticker | compLexity Gaming (Holo) | London 2018": {
@@ -176913,10 +176913,10 @@
     },
     "Sticker | compLexity Gaming | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 4.936,
-            "last_30d": 5.3004999999999995,
-            "last_90d": 5.8568333333333324
+            "last_24h": 6.281,
+            "last_7d": 5.472714285714285,
+            "last_30d": 4.90375,
+            "last_90d": 5.238099999999999
         }
     },
     "Sticker | compLexity Gaming | London 2018": {
@@ -177898,9 +177898,9 @@
     "Sticker | dephh (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 1.8303999999999998,
-            "last_90d": 2.03336
+            "last_7d": 1.63,
+            "last_30d": 1.64,
+            "last_90d": 2.017846153846154
         }
     },
     "Sticker | dephh (Foil) | London 2018": {
@@ -177945,10 +177945,10 @@
     },
     "Sticker | dephh | Katowice 2019": {
         "steam": {
-            "last_24h": 0.26,
-            "last_7d": 0.248,
-            "last_30d": 0.27959999999999996,
-            "last_90d": 0.319741935483871
+            "last_24h": 0.235,
+            "last_7d": 0.24,
+            "last_30d": 0.2724285714285714,
+            "last_90d": 0.31765957446808507
         }
     },
     "Sticker | dephh | London 2018": {
@@ -178018,9 +178018,9 @@
     "Sticker | device (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 12.632,
-            "last_30d": 10.157100000000002,
-            "last_90d": 12.360425000000001
+            "last_7d": null,
+            "last_30d": 13.061,
+            "last_90d": 11.948814814814815
         }
     },
     "Sticker | device (Foil) | Krakow 2017": {
@@ -178073,8 +178073,8 @@
     },
     "Sticker | device (Gold) | Katowice 2019": {
         "steam": {
-            "last_24h": 71.8,
-            "last_7d": 71.8,
+            "last_24h": null,
+            "last_7d": null,
             "last_30d": 71.8,
             "last_90d": 163.0666
         }
@@ -178177,10 +178177,10 @@
     },
     "Sticker | device | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 2.1180000000000003,
-            "last_30d": 2.0821111111111117,
-            "last_90d": 2.19880303030303
+            "last_24h": 2.231,
+            "last_7d": 2.1175,
+            "last_30d": 2.0846666666666662,
+            "last_90d": 2.113735042735043
         }
     },
     "Sticker | device | Krakow 2017": {
@@ -178194,9 +178194,9 @@
     "Sticker | device | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 6.3225,
+            "last_7d": 6.337,
             "last_30d": 5.8058571428571435,
-            "last_90d": 5.719260869565217
+            "last_90d": 5.7863500000000005
         }
     },
     "Sticker | device | MLG Columbus 2016": {
@@ -179433,10 +179433,10 @@
     },
     "Sticker | dupreeh (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 3.94,
-            "last_7d": 4.073,
-            "last_30d": 3.1378571428571433,
-            "last_90d": 4.09385
+            "last_24h": 4.03,
+            "last_7d": 4.04,
+            "last_30d": 4.151181818181818,
+            "last_90d": 4.094820512820513
         }
     },
     "Sticker | dupreeh (Foil) | Krakow 2017": {
@@ -179523,8 +179523,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": null,
-            "last_90d": null
+            "last_30d": 55.007000000000005,
+            "last_90d": 55.007000000000005
         }
     },
     "Sticker | dupreeh (Gold) | Krakow 2017": {
@@ -179657,10 +179657,10 @@
     },
     "Sticker | dupreeh | Katowice 2019": {
         "steam": {
-            "last_24h": 0.3746666666666667,
-            "last_7d": 0.3814,
-            "last_30d": 0.39301851851851854,
-            "last_90d": 0.415883211678832
+            "last_24h": null,
+            "last_7d": 0.31033333333333335,
+            "last_30d": 0.3559464285714286,
+            "last_90d": 0.38447468354430364
         }
     },
     "Sticker | dupreeh | Krakow 2017": {
@@ -179674,9 +179674,9 @@
     "Sticker | dupreeh | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.199,
+            "last_7d": null,
             "last_30d": 1.1233333333333335,
-            "last_90d": 1.087722222222222
+            "last_90d": 1.0831176470588235
         }
     },
     "Sticker | dupreeh | MLG Columbus 2016": {
@@ -181666,9 +181666,9 @@
     "Sticker | fitch (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 3.7542500000000003,
-            "last_90d": 3.5323749999999996
+            "last_7d": 2.455,
+            "last_30d": 2.4613333333333336,
+            "last_90d": 2.499818181818182
         }
     },
     "Sticker | fitch (Gold) | Boston 2018": {
@@ -181681,10 +181681,10 @@
     },
     "Sticker | fitch (Gold) | Katowice 2019": {
         "steam": {
-            "last_24h": 19.64,
-            "last_7d": 19.64,
-            "last_30d": 19.64,
-            "last_90d": 32.224125
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": null,
+            "last_90d": null
         }
     },
     "Sticker | fitch | Boston 2018": {
@@ -181697,10 +181697,10 @@
     },
     "Sticker | fitch | Katowice 2019": {
         "steam": {
-            "last_24h": 0.488,
-            "last_7d": 0.576875,
-            "last_30d": 0.6113,
-            "last_90d": 0.46566233766233767
+            "last_24h": null,
+            "last_7d": 0.25899999999999995,
+            "last_30d": 0.23246666666666665,
+            "last_90d": 0.28568085106382984
         }
     },
     "Sticker | flamie (Foil) | Atlanta 2017": {
@@ -182074,9 +182074,9 @@
     "Sticker | flusha (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 8.8,
-            "last_30d": 9.683333333333334,
-            "last_90d": 10.908411764705884
+            "last_7d": 11.2,
+            "last_30d": 8.785499999999999,
+            "last_90d": 9.708333333333334
         }
     },
     "Sticker | flusha (Foil) | Krakow 2017": {
@@ -182116,7 +182116,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 71.74549999999999
+            "last_90d": 69.629
         }
     },
     "Sticker | flusha (Gold) | Krakow 2017": {
@@ -182178,9 +182178,9 @@
     "Sticker | flusha | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.9068571428571428,
-            "last_30d": 1.1778421052631576,
-            "last_90d": 1.3550421686746985
+            "last_7d": 0.890888888888889,
+            "last_30d": 0.8875454545454545,
+            "last_90d": 0.9239176470588235
         }
     },
     "Sticker | flusha | Krakow 2017": {
@@ -182905,10 +182905,10 @@
     },
     "Sticker | gade | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.57,
-            "last_30d": 0.44561111111111107,
-            "last_90d": 0.6493333333333332
+            "last_24h": 0.568,
+            "last_7d": 0.569,
+            "last_30d": 0.45987500000000003,
+            "last_90d": 0.6479310344827585
         }
     },
     "Sticker | gafolo (Foil) | Cologne 2026": {
@@ -183001,10 +183001,10 @@
     },
     "Sticker | gla1ve (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 2.513333333333333,
-            "last_30d": 2.605,
-            "last_90d": 3.1375454545454544
+            "last_24h": 2.642,
+            "last_7d": 2.634,
+            "last_30d": 2.5423,
+            "last_90d": 2.445586206896552
         }
     },
     "Sticker | gla1ve (Foil) | Krakow 2017": {
@@ -183018,9 +183018,9 @@
     "Sticker | gla1ve (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 6.533,
-            "last_30d": 6.533,
-            "last_90d": 7.205000000000001
+            "last_7d": 4.936,
+            "last_30d": 5.734500000000001,
+            "last_90d": 6.880857142857144
         }
     },
     "Sticker | gla1ve (Glitter) | Antwerp 2022": {
@@ -183075,8 +183075,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 68.188,
-            "last_90d": 68.188
+            "last_30d": null,
+            "last_90d": 75.63
         }
     },
     "Sticker | gla1ve (Gold) | Krakow 2017": {
@@ -183161,10 +183161,10 @@
     },
     "Sticker | gla1ve | Katowice 2019": {
         "steam": {
-            "last_24h": 0.36019999999999996,
-            "last_7d": 0.38366666666666666,
-            "last_30d": 0.37561538461538463,
-            "last_90d": 0.4335932203389831
+            "last_24h": 0.3015,
+            "last_7d": 0.29893749999999997,
+            "last_30d": 0.30699999999999994,
+            "last_90d": 0.34292413793103443
         }
     },
     "Sticker | gla1ve | Krakow 2017": {
@@ -183177,8 +183177,8 @@
     },
     "Sticker | gla1ve | London 2018": {
         "steam": {
-            "last_24h": 0.651,
-            "last_7d": 0.6523333333333333,
+            "last_24h": null,
+            "last_7d": 0.651,
             "last_30d": 0.8464285714285714,
             "last_90d": 0.9139999999999999
         }
@@ -183210,9 +183210,9 @@
     "Sticker | gob b (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 3.706,
-            "last_30d": 3.6998571428571423,
-            "last_90d": 3.5685714285714285
+            "last_7d": 2.954,
+            "last_30d": 2.922,
+            "last_90d": 2.7544999999999997
         }
     },
     "Sticker | gob b (Foil) | Krakow 2017": {
@@ -183227,8 +183227,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 6.6875,
-            "last_90d": 8.3024
+            "last_30d": 8.482,
+            "last_90d": 7.58475
         }
     },
     "Sticker | gob b (Gold) | Boston 2018": {
@@ -183243,8 +183243,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": null,
-            "last_90d": 47.162
+            "last_30d": 58.707,
+            "last_90d": 45.0215
         }
     },
     "Sticker | gob b (Gold) | Krakow 2017": {
@@ -183289,10 +183289,10 @@
     },
     "Sticker | gob b | Katowice 2019": {
         "steam": {
-            "last_24h": 0.4685,
-            "last_7d": 0.5026153846153846,
-            "last_30d": 0.5668749999999999,
-            "last_90d": 0.5413662790697675
+            "last_24h": null,
+            "last_7d": 0.2500454545454545,
+            "last_30d": 0.2526140350877193,
+            "last_90d": 0.32900740740740736
         }
     },
     "Sticker | gob b | Krakow 2017": {
@@ -183306,9 +183306,9 @@
     "Sticker | gob b | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.744,
-            "last_30d": 0.7532857142857142,
-            "last_90d": 1.0100526315789475
+            "last_7d": null,
+            "last_30d": 0.763,
+            "last_90d": 0.9417333333333334
         }
     },
     "Sticker | gr1ks (Foil) | Cologne 2026": {
@@ -186273,10 +186273,10 @@
     },
     "Sticker | jkaem (Foil) | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": null,
-            "last_90d": 5.577333333333333
+            "last_24h": 3.237,
+            "last_7d": 3.434,
+            "last_30d": 3.3318333333333334,
+            "last_90d": 3.3318333333333334
         }
     },
     "Sticker | jkaem (Foil) | MLG Columbus 2016": {
@@ -186401,10 +186401,10 @@
     },
     "Sticker | jkaem | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.4545,
-            "last_30d": 0.4332,
-            "last_90d": 0.5703023255813954
+            "last_24h": 0.429,
+            "last_7d": 0.429,
+            "last_30d": 0.44939999999999997,
+            "last_90d": 0.5517647058823529
         }
     },
     "Sticker | jkaem | MLG Columbus 2016": {
@@ -186474,9 +186474,9 @@
     "Sticker | jks (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 10.930333333333332,
-            "last_90d": 10.8522
+            "last_7d": 9.046,
+            "last_30d": 9.1,
+            "last_90d": 10.4194
         }
     },
     "Sticker | jks (Foil) | Singapore 2026": {
@@ -186674,9 +186674,9 @@
     "Sticker | jks | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.024333333333333,
-            "last_30d": 0.9894615384615384,
-            "last_90d": 0.9658888888888889
+            "last_7d": null,
+            "last_30d": 0.9955999999999999,
+            "last_90d": 0.9618571428571429
         }
     },
     "Sticker | jks | Paris 2023": {
@@ -186978,8 +186978,8 @@
     "Sticker | k0nfig (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 7.9,
-            "last_30d": 7.891500000000001,
+            "last_7d": null,
+            "last_30d": 7.9,
             "last_90d": 8.597875000000002
         }
     },
@@ -187098,9 +187098,9 @@
     "Sticker | k0nfig | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.5665,
-            "last_30d": 0.655,
-            "last_90d": 0.6852195121951219
+            "last_7d": 0.598,
+            "last_30d": 0.6526666666666667,
+            "last_90d": 0.6845128205128205
         }
     },
     "Sticker | k0nfig | Paris 2023": {
@@ -188409,10 +188409,10 @@
     },
     "Sticker | kioShiMa (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": 7.346666666666667,
-            "last_90d": 7.074588235294117
+            "last_24h": 9.23,
+            "last_7d": 9.23,
+            "last_30d": 8.428,
+            "last_90d": 7.194333333333333
         }
     },
     "Sticker | kioShiMa (Foil) | Krakow 2017": {
@@ -188473,10 +188473,10 @@
     },
     "Sticker | kioShiMa | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.848,
-            "last_30d": 1.1375,
-            "last_90d": 1.2757011494252875
+            "last_24h": 0.909,
+            "last_7d": 0.6843999999999999,
+            "last_30d": 0.7999999999999999,
+            "last_90d": 0.8730000000000002
         }
     },
     "Sticker | kioShiMa | Krakow 2017": {
@@ -192721,10 +192721,10 @@
     },
     "Sticker | n0thing (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 3.072,
-            "last_7d": 2.9440000000000004,
-            "last_30d": 2.574904761904762,
-            "last_90d": 2.734555555555556
+            "last_24h": null,
+            "last_7d": 3.06675,
+            "last_30d": 2.651238095238095,
+            "last_90d": 2.733528301886793
         }
     },
     "Sticker | n0thing (Foil) | Krakow 2017": {
@@ -192778,9 +192778,9 @@
     "Sticker | n0thing | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.27810000000000007,
-            "last_30d": 0.27230769230769225,
-            "last_90d": 0.3801061946902656
+            "last_7d": 0.2802,
+            "last_30d": 0.2737142857142857,
+            "last_90d": 0.3683902439024392
         }
     },
     "Sticker | n0thing | Krakow 2017": {
@@ -193364,7 +193364,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 11.673
+            "last_90d": null
         }
     },
     "Sticker | nex (Foil) | MLG Columbus 2016": {
@@ -193441,10 +193441,10 @@
     },
     "Sticker | nex | London 2018": {
         "steam": {
-            "last_24h": 3.1,
-            "last_7d": 3.1,
-            "last_30d": 2.579333333333333,
-            "last_90d": 2.2849411764705883
+            "last_24h": null,
+            "last_7d": 1.2195,
+            "last_30d": 2.0196,
+            "last_90d": 2.3094000000000006
         }
     },
     "Sticker | nex | MLG Columbus 2016": {
@@ -193578,9 +193578,9 @@
     "Sticker | ngiN (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 4.692,
-            "last_30d": 4.7305,
-            "last_90d": 4.7305
+            "last_7d": null,
+            "last_30d": 4.315666666666666,
+            "last_90d": 4.4924
         }
     },
     "Sticker | ngiN (Gold) | Boston 2018": {
@@ -193609,10 +193609,10 @@
     },
     "Sticker | ngiN | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.6950000000000001,
-            "last_30d": 0.6507142857142857,
-            "last_90d": 0.69048
+            "last_24h": 0.53,
+            "last_7d": 0.52875,
+            "last_30d": 0.649375,
+            "last_90d": 0.666758620689655
         }
     },
     "Sticker | nicoodoz (Foil) | Austin 2025": {
@@ -194396,7 +194396,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": 0.964,
-            "last_90d": 1.0352727272727273
+            "last_90d": 0.9621428571428571
         }
     },
     "Sticker | nitr0 | MLG Columbus 2016": {
@@ -195050,9 +195050,9 @@
     "Sticker | olofmeister (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 4.802,
-            "last_30d": 4.018705882352942,
-            "last_90d": 4.1219743589743585
+            "last_7d": 4.9,
+            "last_30d": 4.199,
+            "last_90d": 4.125564102564103
         }
     },
     "Sticker | olofmeister (Foil) | Krakow 2017": {
@@ -195169,10 +195169,10 @@
     },
     "Sticker | olofmeister | Katowice 2019": {
         "steam": {
-            "last_24h": 0.5336000000000001,
-            "last_7d": 0.5278333333333334,
-            "last_30d": 0.5165274725274726,
-            "last_90d": 0.7864517374517378
+            "last_24h": 0.476,
+            "last_7d": 0.5038823529411764,
+            "last_30d": 0.5115740740740741,
+            "last_90d": 0.7788854961832065
         }
     },
     "Sticker | olofmeister | Krakow 2017": {
@@ -195724,7 +195724,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 4.955500000000001
+            "last_90d": 5.247333333333333
         }
     },
     "Sticker | paz (Gold) | Boston 2018": {
@@ -195753,10 +195753,10 @@
     },
     "Sticker | paz | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 2,
-            "last_30d": 2.7649999999999997,
-            "last_90d": 3.152214285714286
+            "last_24h": 2.79,
+            "last_7d": 2.785,
+            "last_30d": 2.5595000000000003,
+            "last_90d": 2.857045454545455
         }
     },
     "Sticker | peet (Foil) | Cluj-Napoca 2015": {
@@ -196147,8 +196147,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 4.818307692307692,
-            "last_90d": 3.8569677419354838
+            "last_30d": 2.701,
+            "last_90d": 2.5985
         }
     },
     "Sticker | qikert (Glitter) | Antwerp 2022": {
@@ -196212,7 +196212,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 31.3
+            "last_90d": null
         }
     },
     "Sticker | qikert (Gold) | Rio 2022": {
@@ -196297,10 +196297,10 @@
     },
     "Sticker | qikert | Katowice 2019": {
         "steam": {
-            "last_24h": 0.823,
-            "last_7d": 0.5459999999999999,
-            "last_30d": 0.561578947368421,
-            "last_90d": 0.5282815533980583
+            "last_24h": 0.21,
+            "last_7d": 0.21,
+            "last_30d": 0.28308333333333335,
+            "last_90d": 0.32543137254901966
         }
     },
     "Sticker | qikert | Rio 2022": {
@@ -196458,9 +196458,9 @@
     "Sticker | rain (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 9.687666666666667,
-            "last_30d": 10.48409090909091,
-            "last_90d": 11.60616
+            "last_7d": 8.528500000000001,
+            "last_30d": 10.282777777777778,
+            "last_90d": 11.381478260869565
         }
     },
     "Sticker | rain (Foil) | Krakow 2017": {
@@ -196785,10 +196785,10 @@
     },
     "Sticker | rain | Katowice 2019": {
         "steam": {
-            "last_24h": 1.61,
-            "last_7d": 1.1386153846153846,
-            "last_30d": 1.2562,
-            "last_90d": 1.3238484848484848
+            "last_24h": null,
+            "last_7d": 1.141,
+            "last_30d": 1.2538648648648651,
+            "last_90d": 1.323858585858586
         }
     },
     "Sticker | rain | Krakow 2017": {
@@ -199283,8 +199283,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": 5.961,
-            "last_30d": 4.981333333333333,
-            "last_90d": 4.591478260869565
+            "last_30d": 5.9595,
+            "last_90d": 4.599681818181818
         }
     },
     "Sticker | sergej (Gold) | Berlin 2019": {
@@ -199314,9 +199314,9 @@
     "Sticker | sergej | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.45371428571428574,
-            "last_30d": 0.4525757575757577,
-            "last_90d": 0.5589999999999998
+            "last_7d": 0.4735,
+            "last_30d": 0.454851851851852,
+            "last_90d": 0.5613999999999998
         }
     },
     "Sticker | sh1ro (Champion) | Shanghai 2024": {
@@ -201130,9 +201130,9 @@
     "Sticker | smooya (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 4.34,
-            "last_30d": 4.259214285714286,
-            "last_90d": 4.1727647058823525
+            "last_7d": 2.525,
+            "last_30d": 2.788875,
+            "last_90d": 2.897586206896552
         }
     },
     "Sticker | smooya (Foil) | London 2018": {
@@ -201147,8 +201147,8 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 61.853,
-            "last_90d": 61.853
+            "last_30d": 54.355,
+            "last_90d": 54.4725
         }
     },
     "Sticker | smooya (Gold) | London 2018": {
@@ -201162,17 +201162,17 @@
     "Sticker | smooya | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.6722500000000001,
-            "last_30d": 0.62127397260274,
-            "last_90d": 0.511095238095238
+            "last_7d": 0.262,
+            "last_30d": 0.2292614379084967,
+            "last_90d": 0.25244081632653065
         }
     },
     "Sticker | smooya | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.751,
-            "last_30d": 0.7346923076923079,
-            "last_90d": 0.8174468085106382
+            "last_24h": 0.741,
+            "last_7d": 0.745,
+            "last_30d": 0.7331999999999999,
+            "last_90d": 0.8158541666666667
         }
     },
     "Sticker | snatchie (Foil) | London 2018": {
@@ -201681,9 +201681,9 @@
     },
     "Sticker | stanislaw (Foil) | Katowice 2019": {
         "steam": {
-            "last_24h": 2.415,
-            "last_7d": 2.6133333333333333,
-            "last_30d": 2.517,
+            "last_24h": null,
+            "last_7d": 2.42,
+            "last_30d": 2.5589999999999997,
             "last_90d": 3.0934705882352938
         }
     },
@@ -201810,9 +201810,9 @@
     "Sticker | stanislaw | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.334,
-            "last_30d": 0.3665238095238096,
-            "last_90d": 0.4124183673469389
+            "last_7d": 0.305,
+            "last_30d": 0.3522,
+            "last_90d": 0.4091458333333333
         }
     },
     "Sticker | stanislaw | London 2018": {
@@ -202674,9 +202674,9 @@
     "Sticker | tabseN (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 3.9215,
-            "last_30d": 4.447166666666667,
-            "last_90d": 3.6504772727272727
+            "last_7d": 2.1315,
+            "last_30d": 2.112833333333333,
+            "last_90d": 2.27475
         }
     },
     "Sticker | tabseN (Foil) | Krakow 2017": {
@@ -202691,7 +202691,7 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 8.056,
+            "last_30d": null,
             "last_90d": 8.53
         }
     },
@@ -202754,9 +202754,9 @@
     "Sticker | tabseN (Gold) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 53.93333333333334,
-            "last_90d": 55.1614
+            "last_7d": 39.001,
+            "last_30d": 55.706500000000005,
+            "last_90d": 55.706500000000005
         }
     },
     "Sticker | tabseN (Gold) | Krakow 2017": {
@@ -202865,10 +202865,10 @@
     },
     "Sticker | tabseN | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.6398333333333334,
-            "last_30d": 0.7181081081081082,
-            "last_90d": 0.5346315789473683
+            "last_24h": 0.314,
+            "last_7d": 0.31877777777777777,
+            "last_30d": 0.29651724137931035,
+            "last_90d": 0.3083148148148148
         }
     },
     "Sticker | tabseN | Krakow 2017": {
@@ -202881,10 +202881,10 @@
     },
     "Sticker | tabseN | London 2018": {
         "steam": {
-            "last_24h": null,
-            "last_7d": null,
-            "last_30d": 0.85275,
-            "last_90d": 0.8896363636363638
+            "last_24h": 0.661,
+            "last_7d": 0.58575,
+            "last_30d": 0.6053333333333334,
+            "last_90d": 0.7274375000000001
         }
     },
     "Sticker | tabseN | Rio 2022": {
@@ -203083,16 +203083,16 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 3.36975,
-            "last_90d": 3.3631034482758624
+            "last_30d": 2.5185,
+            "last_90d": 2.4548823529411763
         }
     },
     "Sticker | tiziaN (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 6.332,
-            "last_90d": 6.85
+            "last_7d": 7.46,
+            "last_30d": 7.46,
+            "last_90d": 6.896
         }
     },
     "Sticker | tiziaN (Glitter) | Antwerp 2022": {
@@ -203116,7 +203116,7 @@
             "last_24h": null,
             "last_7d": null,
             "last_30d": null,
-            "last_90d": 60.917
+            "last_90d": null
         }
     },
     "Sticker | tiziaN (Gold) | London 2018": {
@@ -203145,18 +203145,18 @@
     },
     "Sticker | tiziaN | Katowice 2019": {
         "steam": {
-            "last_24h": 0.417,
-            "last_7d": 0.4638333333333334,
-            "last_30d": 0.5083939393939393,
-            "last_90d": 0.453497175141243
+            "last_24h": 0.22833333333333336,
+            "last_7d": 0.22383333333333333,
+            "last_30d": 0.2390416666666667,
+            "last_90d": 0.2750945945945947
         }
     },
     "Sticker | tiziaN | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": null,
-            "last_90d": 0.80625
+            "last_7d": 0.4975,
+            "last_30d": 0.49466666666666664,
+            "last_90d": 0.7174545454545455
         }
     },
     "Sticker | tomaszin (Foil) | Singapore 2026": {
@@ -203522,9 +203522,9 @@
     "Sticker | twist (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.835,
-            "last_30d": 1.8643333333333334,
-            "last_90d": 2.0250909090909093
+            "last_7d": 1.8099999999999998,
+            "last_30d": 1.8960000000000001,
+            "last_90d": 1.9789999999999999
         }
     },
     "Sticker | twist (Gold) | Katowice 2019": {
@@ -203545,10 +203545,10 @@
     },
     "Sticker | twist | Katowice 2019": {
         "steam": {
-            "last_24h": 0.32,
-            "last_7d": 0.3205,
-            "last_30d": 0.31662962962962965,
-            "last_90d": 0.4067454545454548
+            "last_24h": null,
+            "last_7d": 0.32,
+            "last_30d": 0.31792000000000004,
+            "last_90d": 0.4054000000000002
         }
     },
     "Sticker | ultimate (Embroidered) | Budapest 2025": {
@@ -204994,9 +204994,9 @@
     "Sticker | woxic (Foil) | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": null,
-            "last_30d": 10.862666666666668,
-            "last_90d": 10.739571428571429
+            "last_7d": 12.47,
+            "last_30d": 10.362666666666668,
+            "last_90d": 11.058555555555555
         }
     },
     "Sticker | woxic (Foil) | Singapore 2026": {
@@ -205218,9 +205218,9 @@
     "Sticker | woxic | London 2018": {
         "steam": {
             "last_24h": null,
-            "last_7d": 1.4693333333333332,
-            "last_30d": 1.3304761904761906,
-            "last_90d": 1.4373749999999996
+            "last_7d": 1.42125,
+            "last_30d": 1.3547272727272728,
+            "last_90d": 1.4067313432835817
         }
     },
     "Sticker | woxic | Singapore 2026": {
@@ -205962,9 +205962,9 @@
     "Sticker | xseveN (Foil) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 2.7025,
-            "last_30d": 3.4704545454545457,
-            "last_90d": 3.456029411764707
+            "last_7d": 2.745,
+            "last_30d": 3.6323999999999996,
+            "last_90d": 3.421636363636364
         }
     },
     "Sticker | xseveN (Gold) | Berlin 2019": {
@@ -205978,7 +205978,7 @@
     "Sticker | xseveN (Gold) | Katowice 2019": {
         "steam": {
             "last_24h": null,
-            "last_7d": 35.159,
+            "last_7d": null,
             "last_30d": 37.053,
             "last_90d": 37.58475
         }
@@ -205993,10 +205993,10 @@
     },
     "Sticker | xseveN | Katowice 2019": {
         "steam": {
-            "last_24h": null,
-            "last_7d": 0.6192222222222221,
-            "last_30d": 0.6049354838709677,
-            "last_90d": 0.8785714285714282
+            "last_24h": 0.68,
+            "last_7d": 0.5971,
+            "last_30d": 0.59975,
+            "last_90d": 0.8599732142857143
         }
     },
     "Sticker | yam (Foil) | Cologne 2015": {
